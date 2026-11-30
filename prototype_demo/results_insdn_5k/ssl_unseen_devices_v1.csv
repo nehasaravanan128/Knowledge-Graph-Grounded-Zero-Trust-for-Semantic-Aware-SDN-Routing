@@ -1,0 +1,21 @@
+largest held-out host,model,attack_recall,false_alarm_rate
+200.175.2.130,MLP scratch,0.433,
+200.175.2.130,GNN scratch,0.961,
+200.175.2.130,MLP self-supervised,0.433,
+200.175.2.130,GNN self-supervised,0.994,
+192.168.20.133,MLP scratch,1.0,0.466
+192.168.20.133,GNN scratch,1.0,1.0
+192.168.20.133,MLP self-supervised,1.0,0.453
+192.168.20.133,GNN self-supervised,1.0,0.988
+192.168.3.130,MLP scratch,0.992,0.0
+192.168.3.130,GNN scratch,1.0,0.0
+192.168.3.130,MLP self-supervised,0.89,0.0
+192.168.3.130,GNN self-supervised,1.0,0.0
+192.168.20.134,MLP scratch,0.963,0.018
+192.168.20.134,GNN scratch,1.0,0.0
+192.168.20.134,MLP self-supervised,0.963,0.018
+192.168.20.134,GNN self-supervised,1.0,0.0
+185.127.17.56,MLP scratch,0.999,0.007
+185.127.17.56,GNN scratch,0.999,0.0
+185.127.17.56,MLP self-supervised,0.999,0.0
+185.127.17.56,GNN self-supervised,1.0,0.38

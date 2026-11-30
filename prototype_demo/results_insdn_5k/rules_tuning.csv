@@ -1,0 +1,8 @@
+,accuracy,precision,recall,f1,roc_auc
+1. Rules as written (cut 0.7 trust),0.603,0.954,0.526,0.679,0.714
+"2. Same rules, threshold tuned",0.797,0.797,1.0,0.887,0.5
+"3. Same rule signals, weights learned",0.874,0.887,0.965,0.924,0.875
+"3b. Learned rules, decision tree depth 2",0.904,0.994,0.884,0.936,0.969
+"3b. Learned rules, decision tree depth 3",0.991,0.994,0.995,0.995,0.992
+"3b. Learned rules, decision tree depth 4",0.992,0.996,0.994,0.995,0.994
+4. Learned MLP (flow features),0.996,0.997,0.998,0.997,0.999

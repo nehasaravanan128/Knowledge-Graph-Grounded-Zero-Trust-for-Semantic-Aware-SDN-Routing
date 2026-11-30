@@ -1,0 +1,8 @@
+Label,flows,rules_caught,Flat MLP_caught,Graph MLP / GNN_caught
+DDoS,1784,0.978,0.999,0.999
+Probe,1372,0.166,1.0,1.0
+Normal,1017,0.099,0.012,0.002
+DoS,808,0.155,0.991,1.0
+BFA,15,0.0,1.0,1.0
+Web-Attack,3,0.0,1.0,1.0
+U2R,1,0.0,1.0,1.0

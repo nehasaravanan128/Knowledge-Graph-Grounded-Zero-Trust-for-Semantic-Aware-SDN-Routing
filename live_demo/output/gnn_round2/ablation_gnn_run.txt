@@ -1,0 +1,7 @@
+=== round 1: gnn_no_rules  02:13
+=== round 1: gnn  02:16
+=== round 2: gnn_no_rules  02:20
+=== round 2: gnn  02:23
+=== round 3: gnn_no_rules  02:27
+=== round 3: gnn  02:30
+ALL_DONE

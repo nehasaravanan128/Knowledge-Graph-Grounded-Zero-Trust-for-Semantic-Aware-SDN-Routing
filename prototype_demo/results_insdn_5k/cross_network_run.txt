@@ -1,0 +1,27 @@
+InSDN 343,889 flows (80.1% attack); CIC-IDS2017 2,827,876 flows (19.7% attack); 27 shared features
+CIC labels: {'BENIGN': 2271320, 'DoS Hulk': 230124, 'PortScan': 158804, 'DDoS': 128025, 'DoS GoldenEye': 10293, 'FTP-Patator': 7935, 'SSH-Patator': 5897, 'DoS slowloris': 5796, 'DoS Slowhttptest': 5499, 'Bot': 1956, 'Web Attack ï¿½ Brute Force': 1507, 'Web Attack ï¿½ XSS': 652, 'Infiltration': 36, 'Web Attack ï¿½ Sql Injection': 21, 'Heartbleed': 11}
+median, InSDN vs CIC:
+       Flow Duration  Flow Byts/s  Flow Pkts/s  Tot Fwd Pkts  Tot Bwd Pkts  TotLen Fwd Pkts  Flow IAT Std  Idle Mean  Fwd Pkt Len Std  Pkt Len Std  SYN Flag Cnt  RST Flag Cnt  URG Flag Cnt  PSH Flag Cnt  FIN Flag Cnt  Init Fwd Win Byts  Init Bwd Win Byts  Fwd Act Data Pkts  bwd_fwd_ratio  act_data_ratio  zero_bwd  svc_web  svc_remote  svc_file  svc_db  svc_email  svc_dns
+InSDN           7.84         0.00          7.2           0.0           1.1             0.00          0.00        0.0              0.0         0.00           0.0           0.0           0.0           0.0           0.0              -0.69               0.00               0.00            2.0             0.0       0.0      0.0         0.0       0.0     0.0        0.0      0.0
+CIC            10.35         8.43          4.7           1.1           1.1             4.14          4.94        0.0              0.0         3.31           0.0           0.0           0.0           0.0           0.0               5.53              -0.69               0.69            1.0             0.5       0.0      0.0         0.0       0.0     0.0        0.0      0.0
+
+all-attack answer: InSDN test accuracy 0.797; all-normal answer: CIC test accuracy 0.804
+{'test': 'Random forest: within InSDN (random)', 'accuracy': 0.999, 'balanced_acc': 0.999, 'f1': 1.0, 'attacks_caught': 1.0, 'false_alarms': 0.002}
+{'test': 'Random forest: within CIC (random)', 'accuracy': 0.997, 'balanced_acc': 0.996, 'f1': 0.991, 'attacks_caught': 0.995, 'false_alarms': 0.003}
+{'test': 'Random forest: train InSDN -> test CIC', 'accuracy': 0.799, 'balanced_acc': 0.833, 'f1': 0.634, 'attacks_caught': 0.89, 'false_alarms': 0.224}
+{'test': 'Random forest: train CIC -> test InSDN', 'accuracy': 0.203, 'balanced_acc': 0.5, 'f1': 0.0, 'attacks_caught': 0.0, 'false_alarms': 0.0}
+{'test': 'Gradient boosting: within InSDN (random)', 'accuracy': 0.999, 'balanced_acc': 0.999, 'f1': 1.0, 'attacks_caught': 1.0, 'false_alarms': 0.002}
+{'test': 'Gradient boosting: within CIC (random)', 'accuracy': 0.997, 'balanced_acc': 0.997, 'f1': 0.992, 'attacks_caught': 0.997, 'false_alarms': 0.004}
+{'test': 'Gradient boosting: train InSDN -> test CIC', 'accuracy': 0.706, 'balanced_acc': 0.771, 'f1': 0.539, 'attacks_caught': 0.878, 'false_alarms': 0.336}
+{'test': 'Gradient boosting: train CIC -> test InSDN', 'accuracy': 0.203, 'balanced_acc': 0.5, 'f1': 0.0, 'attacks_caught': 0.0, 'false_alarms': 0.0}
+{'test': 'MLP: within InSDN (random)', 'accuracy': 1.0, 'balanced_acc': 0.999, 'f1': 1.0, 'attacks_caught': 1.0, 'false_alarms': 0.001}
+{'test': 'MLP: within CIC (random)', 'accuracy': 0.993, 'balanced_acc': 0.994, 'f1': 0.983, 'attacks_caught': 0.995, 'false_alarms': 0.007}
+{'test': 'MLP: train InSDN -> test CIC', 'accuracy': 0.728, 'balanced_acc': 0.767, 'f1': 0.545, 'attacks_caught': 0.83, 'false_alarms': 0.297}
+{'test': 'MLP: train CIC -> test InSDN', 'accuracy': 0.23, 'balanced_acc': 0.513, 'f1': 0.069, 'attacks_caught': 0.036, 'false_alarms': 0.01}
+{'test': 'Random forest: new hosts, InSDN only', 'accuracy': 0.749, 'balanced_acc': 0.716, 'f1': 0.83, 'attacks_caught': 0.772, 'false_alarms': 0.34, 'per_fold': '[0.452, 0.592, 0.996, 0.971, 0.999]'}
+{'test': 'Random forest: new hosts, InSDN + CIC', 'accuracy': 0.817, 'balanced_acc': 0.837, 'f1': 0.875, 'attacks_caught': 0.803, 'false_alarms': 0.129, 'per_fold': '[0.537, 0.846, 0.991, 0.962, 0.999]'}
+{'test': 'Gradient boosting: new hosts, InSDN only', 'accuracy': 0.703, 'balanced_acc': 0.525, 'f1': 0.816, 'attacks_caught': 0.826, 'false_alarms': 0.775, 'per_fold': '[0.587, 0.081, 1.0, 0.954, 0.999]'}
+{'test': 'Gradient boosting: new hosts, InSDN + CIC', 'accuracy': 0.821, 'balanced_acc': 0.806, 'f1': 0.881, 'attacks_caught': 0.831, 'false_alarms': 0.219, 'per_fold': '[0.6, 0.737, 0.999, 0.966, 0.999]'}
+{'test': 'MLP: new hosts, InSDN only', 'accuracy': 0.663, 'balanced_acc': 0.491, 'f1': 0.787, 'attacks_caught': 0.781, 'false_alarms': 0.799, 'per_fold': '[0.479, 0.044, 0.996, 0.961, 0.999]'}
+{'test': 'MLP: new hosts, InSDN + CIC', 'accuracy': 0.82, 'balanced_acc': 0.778, 'f1': 0.883, 'attacks_caught': 0.849, 'false_alarms': 0.293, 'per_fold': '[0.651, 0.65, 0.996, 0.955, 0.999]'}
+saved results_insdn_5k/cross_network.csv

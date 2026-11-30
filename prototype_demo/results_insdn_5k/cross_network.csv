@@ -1,0 +1,19 @@
+test,accuracy,balanced_acc,f1,attacks_caught,false_alarms,per_fold
+Random forest: within InSDN (random),0.999,0.999,1.0,1.0,0.002,
+Random forest: within CIC (random),0.997,0.996,0.991,0.995,0.003,
+Random forest: train InSDN -> test CIC,0.799,0.833,0.634,0.89,0.224,
+Random forest: train CIC -> test InSDN,0.203,0.5,0.0,0.0,0.0,
+Gradient boosting: within InSDN (random),0.999,0.999,1.0,1.0,0.002,
+Gradient boosting: within CIC (random),0.997,0.997,0.992,0.997,0.004,
+Gradient boosting: train InSDN -> test CIC,0.706,0.771,0.539,0.878,0.336,
+Gradient boosting: train CIC -> test InSDN,0.203,0.5,0.0,0.0,0.0,
+MLP: within InSDN (random),1.0,0.999,1.0,1.0,0.001,
+MLP: within CIC (random),0.993,0.994,0.983,0.995,0.007,
+MLP: train InSDN -> test CIC,0.728,0.767,0.545,0.83,0.297,
+MLP: train CIC -> test InSDN,0.23,0.513,0.069,0.036,0.01,
+"Random forest: new hosts, InSDN only",0.749,0.716,0.83,0.772,0.34,"[0.452, 0.592, 0.996, 0.971, 0.999]"
+"Random forest: new hosts, InSDN + CIC",0.817,0.837,0.875,0.803,0.129,"[0.537, 0.846, 0.991, 0.962, 0.999]"
+"Gradient boosting: new hosts, InSDN only",0.703,0.525,0.816,0.826,0.775,"[0.587, 0.081, 1.0, 0.954, 0.999]"
+"Gradient boosting: new hosts, InSDN + CIC",0.821,0.806,0.881,0.831,0.219,"[0.6, 0.737, 0.999, 0.966, 0.999]"
+"MLP: new hosts, InSDN only",0.663,0.491,0.787,0.781,0.799,"[0.479, 0.044, 0.996, 0.961, 0.999]"
+"MLP: new hosts, InSDN + CIC",0.82,0.778,0.883,0.849,0.293,"[0.651, 0.65, 0.996, 0.955, 0.999]"

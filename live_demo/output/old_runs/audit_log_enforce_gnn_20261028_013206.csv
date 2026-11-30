@@ -1,0 +1,150 @@
+time,device,host,dst,service,sensitivity,behaviour,flow_trust,device_trust,cold_start,policy,path,openflow_action,reason
+01:32:14,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.10:0,other,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect other
+01:32:15,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:15,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:15,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:16,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.10:0,other,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:16,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:16,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.75,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:16,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.786,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:16,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.812,False,1,DIRECT,FORWARD,trust 0.86 high
+01:32:16,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.833,False,1,DIRECT,FORWARD,trust 0.87 high
+01:32:16,203.0.113.5@02:00:cb:00:71:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,0.978,0.619,True,1,DIRECT,FORWARD,trust 0.71 high
+01:32:17,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect email
+01:32:17,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:17,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:17,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:17,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:18,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:18,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:18,203.0.113.5@02:00:cb:00:71:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.745,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:18,203.0.113.5@02:00:cb:00:71:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.782,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:18,203.0.113.5@02:00:cb:00:71:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.809,False,1,DIRECT,FORWARD,trust 0.86 high
+01:32:18,203.0.113.5@02:00:cb:00:71:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.831,False,1,DIRECT,FORWARD,trust 0.87 high
+01:32:18,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:18,203.0.113.11@02:00:cb:00:71:0b,customer7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:18,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:18,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:18,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:18,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:18,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:18,203.0.113.6@02:00:cb:00:71:06,customer2,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:18,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:18,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:18,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:18,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.80:445,file,HIGH,normal-behaviour,,0.699,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:19,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:19,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.698,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:19,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.272,False,6,BLOCKED,DROP,trust 0.27 rejected for MEDIUM-sensitivity dns
+01:32:19,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:20,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:20,203.0.113.11@02:00:cb:00:71:0b,customer7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:20,203.0.113.6@02:00:cb:00:71:06,customer2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.749,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:20,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:20,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:20,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.748,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:20,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:20,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:20,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:20,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.20.50:3306,db,HIGH,normal-behaviour,1.0,0.748,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:20,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:20,203.0.113.7@02:00:cb:00:71:07,customer3,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:20,203.0.113.6@02:00:cb:00:71:06,customer2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.785,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:20,203.0.113.8@02:00:cb:00:71:08,customer4,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:20,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:20,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:20,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:20,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:20,203.0.113.7@02:00:cb:00:71:07,customer3,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:20,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect email
+01:32:20,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.20.80:445,file,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:20,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.624,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect dns
+01:32:20,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.624,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect dns
+01:32:20,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:21,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.699,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+01:32:21,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.80:445,file,HIGH,normal-behaviour,,0.572,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:21,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:21,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.622,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect email
+01:32:21,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.3.10:80,web,LOW,normal-behaviour,,0.275,False,5,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.28 low: inspect even LOW-sensitivity traffic
+01:32:21,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.483,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.48 medium: inspect dns
+01:32:21,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.698,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+01:32:22,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+01:32:22,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.20.80:445,file,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:22,203.0.113.11@02:00:cb:00:71:0b,customer7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.747,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:22,203.0.113.8@02:00:cb:00:71:08,customer4,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:22,203.0.113.10@02:00:cb:00:71:0a,customer6,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,192.168.20.25@02:00:c0:a8:14:19,pc11,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,203.0.113.9@02:00:cb:00:71:09,customer5,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:22,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:22,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.749,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:22,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.749,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:22,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:22,203.0.113.11@02:00:cb:00:71:0b,customer7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:22,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.748,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:22,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:22,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.644,False,1,DIRECT,FORWARD,trust 0.73 high
+01:32:22,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:22,203.0.113.12@02:00:cb:00:71:0c,customer8,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.697,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:22,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.3.10:80,web,LOW,normal-behaviour,0.999,0.382,False,2,DIRECT,FORWARD,trust 0.54 enough for LOW-sensitivity web
+01:32:22,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.632,False,1,DIRECT,FORWARD,trust 0.72 high
+01:32:22,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.748,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:22,203.0.113.7@02:00:cb:00:71:07,customer3,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:22,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:22,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.75,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:22,203.0.113.10@02:00:cb:00:71:0a,customer6,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:22,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.786,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:22,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:22,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.697,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+01:32:22,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.697,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect email
+01:32:24,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.746,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:24,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.783,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:24,203.0.113.8@02:00:cb:00:71:08,customer4,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.747,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:24,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.746,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:24,203.0.113.9@02:00:cb:00:71:09,customer5,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:24,203.0.113.12@02:00:cb:00:71:0c,customer8,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:24,203.0.113.9@02:00:cb:00:71:09,customer5,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.749,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:24,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.691,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.69 medium: inspect dns
+01:32:24,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.622,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:24,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.63,False,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.63 medium: inspect dns
+01:32:25,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.384,False,6,BLOCKED,DROP,trust 0.38 rejected for MEDIUM-sensitivity dns
+01:32:25,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.20.80:445,file,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:25,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.692,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.69 medium: inspect email
+01:32:26,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.692,False,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.69 medium: inspect dns
+01:32:26,192.168.20.25@02:00:c0:a8:14:19,pc11,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.697,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:26,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.742,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:26,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.78,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:26,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.20.50:3306,db,HIGH,normal-behaviour,1.0,0.697,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:26,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.746,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:26,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.677,False,1,DIRECT,FORWARD,trust 0.76 high
+01:32:26,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.714,False,1,DIRECT,FORWARD,trust 0.79 high
+01:32:26,203.0.113.12@02:00:cb:00:71:0c,customer8,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:26,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+01:32:26,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.744,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:26,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.732,False,1,DIRECT,FORWARD,trust 0.80 high
+01:32:26,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.762,False,1,DIRECT,FORWARD,trust 0.82 high
+01:32:26,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,,0.616,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:27,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.3.10:80,web,LOW,normal-behaviour,,0.385,False,5,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.39 low: inspect even LOW-sensitivity traffic
+01:32:27,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.624,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect email
+01:32:27,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.696,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+01:32:28,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.693,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:28,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.467,False,2,DIRECT,FORWARD,trust 0.60 enough for LOW-sensitivity web
+01:32:28,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+01:32:28,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.746,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:28,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.783,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:30,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.468,False,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.47 medium: inspect dns
+01:32:30,192.168.20.25@02:00:c0:a8:14:19,pc11,192.168.20.80:445,file,HIGH,normal-behaviour,,0.692,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:30,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.695,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.69 medium: inspect dns
+01:32:31,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.531,False,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.53 medium: inspect dns
+01:32:32,192.168.20.25@02:00:c0:a8:14:19,pc11,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.742,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:32,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.745,False,1,DIRECT,FORWARD,trust 0.81 high
+01:32:32,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.782,False,1,DIRECT,FORWARD,trust 0.84 high
+01:32:32,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.622,False,1,DIRECT,FORWARD,trust 0.72 high
+01:32:32,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.655,False,1,DIRECT,FORWARD,trust 0.74 high
+01:32:30,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,,0.69,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+01:32:31,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.742,False,1,DIRECT,FORWARD,trust 0.81 high

@@ -1,0 +1,6 @@
+,accuracy,precision,recall,f1,roc_auc
+"Rule-based + label base (mid-review, LEAKY)",0.975,0.963,1.0,0.981,1.0
+"Rule-based, no label (static baseline)",0.519,0.891,0.312,0.462,0.733
+Flat MLP (flow features only),0.972,0.962,0.997,0.979,0.996
+Graph MLP / GNN (flow + 2-hop KG),0.985,0.985,0.992,0.988,0.999
+Graph MLP / GNN - unseen source devices,0.866,0.974,0.82,0.891,0.977

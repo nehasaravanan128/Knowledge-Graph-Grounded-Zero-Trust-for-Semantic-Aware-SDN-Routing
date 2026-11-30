@@ -1,0 +1,24 @@
+A. train 3503 (79.7% attack), test 1497 (79.6% attack)
+   test labels: {'DDoS': 535, 'Probe': 411, 'Normal': 305, 'DoS': 242, 'BFA': 4}
+   call-everything-attack would score accuracy 0.796
+                         accuracy  precision  recall     f1  roc_auc  false_alarm_rate
+Rules as written            0.681      0.936   0.643  0.762    0.736             0.170
+Decision tree (depth 3)     0.944      0.991   0.938  0.964    0.970             0.033
+MLP, flow features          0.991      0.997   0.992  0.995    0.998             0.013
+MLP + graph features        0.995      0.998   0.995  0.997    1.000             0.007
+GNN                         1.000      1.000   1.000  1.000    1.000             0.000
+
+B. DDoS never seen: train 2911, test 2089 (1784 DDoS, 305 normal)
+
+B. DoS never seen: train 3887, test 1113 (808 DoS, 305 normal)
+
+B. Probe never seen: train 3323, test 1677 (1372 Probe, 305 normal)
+
+                        attack_recall               false_alarm_rate              
+held-out attack                  DDoS    DoS  Probe             DDoS    DoS  Probe
+model                                                                             
+Decision tree (depth 3)         1.000  0.452  1.000             0.03  0.026  0.062
+GNN                             0.920  1.000  0.798             0.00  0.000  0.000
+MLP + graph features            0.999  0.016  1.000             0.00  0.007  0.000
+MLP, flow features              0.999  0.913  0.626             0.01  0.000  0.003
+Rules as written                0.978  0.155  0.166             0.17  0.170  0.170

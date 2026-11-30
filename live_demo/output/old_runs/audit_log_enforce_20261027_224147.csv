@@ -1,0 +1,19 @@
+time,device,host,dst,service,sensitivity,behaviour,flow_trust,device_trust,cold_start,policy,path,openflow_action,reason
+22:41:55,192.168.20.11@00:00:00:00:20:11,pc1,192.168.3.10:0,other,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect other
+22:41:55,192.168.20.11@00:00:00:00:20:11,pc1,192.168.3.10:0,other,MEDIUM,normal-behaviour,0.9,0.6,True,1,DIRECT,FORWARD,trust 0.90 high
+22:41:56,192.168.20.12@00:00:00:00:20:12,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+22:41:56,192.168.20.12@00:00:00:00:20:12,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+22:41:56,192.168.20.12@00:00:00:00:20:12,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+22:41:57,192.168.20.11@00:00:00:00:20:11,pc1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.699,False,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,192.168.20.11@00:00:00:00:20:11,pc1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.728,False,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,192.168.20.11@00:00:00:00:20:11,pc1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.75,False,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,192.168.20.11@00:00:00:00:20:11,pc1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.766,False,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,192.168.20.11@00:00:00:00:20:11,pc1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.78,False,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,192.168.20.12@00:00:00:00:20:12,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,0.9,0.6,True,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,192.168.20.12@00:00:00:00:20:12,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,0.9,0.66,True,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,192.168.20.12@00:00:00:00:20:12,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,0.9,0.7,False,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,203.0.113.5@00:00:00:71:13:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.6,True,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,203.0.113.5@00:00:00:71:13:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.66,True,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,203.0.113.5@00:00:00:71:13:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.7,False,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,203.0.113.5@00:00:00:71:13:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.729,False,1,DIRECT,FORWARD,trust 0.90 high
+22:41:57,203.0.113.5@00:00:00:71:13:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,0.9,0.75,False,1,DIRECT,FORWARD,trust 0.90 high

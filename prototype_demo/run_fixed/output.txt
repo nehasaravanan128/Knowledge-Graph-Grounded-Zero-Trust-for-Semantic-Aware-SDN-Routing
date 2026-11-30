@@ -1,0 +1,381 @@
+Total rows loaded: 6000
+Unique Source IPs: 667
+Unique Destination IPs: 172
+
+Label breakdown:
+Dataset
+Normal         2000
+Attack-OVS     2000
+Attack-Meta    2000
+Name: count, dtype: int64
+Using 5000 rows for prototype
+Nodes added to graph: 780
+Edges added to graph: 1403
+
+==================================================
+LAYER 3: ZERO TRUST SCORING
+==================================================
+
+Calculating trust scores for all flows...
+Trust scoring complete!
+
+Updating Knowledge Graph edges with trust scores...
+Calculating device-level trust scores...
+
+==================================================
+ZERO TRUST SCORING SUMMARY
+==================================================
+
+Total flows scored: 5000
+
+Trust Score Statistics:
+  Average trust score : 0.404
+  Highest trust score : 0.900
+  Lowest trust score  : 0.000
+
+Decision Breakdown:
+  DENY: 3314 flows (66.3%)
+  ALLOW: 1560 flows (31.2%)
+  FLAG: 126 flows (2.5%)
+
+Device Risk Levels:
+  LOW risk devices: 86
+  MEDIUM risk devices: 176
+  HIGH risk devices: 518
+
+Sample of scored flows:
+        Src IP          Dst IP      Label  Trust_Score Decision
+ 192.168.20.23   192.168.20.60     Normal         0.90    ALLOW
+  203.0.113.66   192.168.3.130        DoS         0.30     DENY
+ 192.168.20.16   162.9.247.222     Normal         0.90    ALLOW
+ 198.51.100.23   192.168.20.50      Probe         0.15     DENY
+96.159.250.203   192.168.3.130 Web-Attack         0.30     DENY
+ 192.168.20.14    192.168.20.2     Normal         0.80    ALLOW
+ 192.168.20.17 131.119.194.139     Normal         0.90    ALLOW
+ 192.168.20.28  107.24.168.185     Normal         0.90    ALLOW
+ 192.168.20.15   23.150.71.173     Normal         0.90    ALLOW
+ 192.168.20.10   192.168.20.60     Normal         0.90    ALLOW
+
+Layer 3 Zero Trust Scoring Complete!
+
+==================================================
+LAYER 4: SEMANTIC INTENT
+==================================================
+
+Applying semantic tags to all flows...
+Semantic tagging complete!
+Updating Knowledge Graph edges with semantic tags...
+Updating Knowledge Graph nodes with semantic info...
+
+==================================================
+SEMANTIC INTENT SUMMARY
+==================================================
+
+Total flows tagged: 5000
+
+Service Tag Breakdown:
+  web-traffic: 2232 flows (44.6%)
+  unknown-service: 1136 flows (22.7%)
+  remote-access: 772 flows (15.4%)
+  database-access: 435 flows (8.7%)
+  dns-traffic: 295 flows (5.9%)
+  file-transfer: 129 flows (2.6%)
+  email-traffic: 1 flows (0.0%)
+
+Protocol Tag Breakdown:
+  tcp-communication: 4706 flows (94.1%)
+  udp-communication: 294 flows (5.9%)
+
+Origin Tag Breakdown:
+  external-source: 2770 flows (55.4%)
+  internal-source: 2230 flows (44.6%)
+
+Behaviour Tag Breakdown:
+  normal-behaviour: 2931 flows (58.6%)
+  one-sided-flood: 657 flows (13.1%)
+  brute-force-attempt: 399 flows (8.0%)
+  external-db-access: 255 flows (5.1%)
+  bot-like-traffic: 254 flows (5.1%)
+  data-burst: 254 flows (5.1%)
+  legacy-protocol-risk: 250 flows (5.0%)
+
+Sensitivity Breakdown:
+  LOW-SENSITIVITY: 2232 flows (44.6%)
+  MEDIUM-SENSITIVITY: 1432 flows (28.6%)
+  HIGH-SENSITIVITY: 1336 flows (26.7%)
+
+Final Decision Breakdown (after semantic revision):
+  DENY: 2047 flows (40.9%)
+  ALLOW: 1599 flows (32.0%)
+  FLAG: 1354 flows (27.1%)
+
+Layer 3 vs Layer 4 Decision Comparison:
+  Layer 3 DENY  : 3314 → Layer 4 DENY  : 2047
+  Layer 3 ALLOW : 1560 → Layer 4 ALLOW : 1599
+  Layer 3 FLAG  : 0            → Layer 4 FLAG  : 1354
+
+Sample of fully tagged flows:
+        Src IP          Dst IP      Label  Trust_Score     Service_Tag    Behaviour_Tag        Sensitivity Final_Decision
+ 192.168.20.23   192.168.20.60     Normal         0.90   remote-access normal-behaviour   HIGH-SENSITIVITY          ALLOW
+  203.0.113.66   192.168.3.130        DoS         0.30     web-traffic normal-behaviour    LOW-SENSITIVITY           FLAG
+ 192.168.20.16   162.9.247.222     Normal         0.90     web-traffic normal-behaviour    LOW-SENSITIVITY          ALLOW
+ 198.51.100.23   192.168.20.50      Probe         0.15 unknown-service normal-behaviour MEDIUM-SENSITIVITY           DENY
+96.159.250.203   192.168.3.130 Web-Attack         0.30     web-traffic normal-behaviour    LOW-SENSITIVITY           FLAG
+ 192.168.20.14    192.168.20.2     Normal         0.80     dns-traffic normal-behaviour MEDIUM-SENSITIVITY          ALLOW
+ 192.168.20.17 131.119.194.139     Normal         0.90     web-traffic normal-behaviour    LOW-SENSITIVITY          ALLOW
+ 192.168.20.28  107.24.168.185     Normal         0.90     web-traffic normal-behaviour    LOW-SENSITIVITY          ALLOW
+ 192.168.20.15   23.150.71.173     Normal         0.90     web-traffic normal-behaviour    LOW-SENSITIVITY          ALLOW
+ 192.168.20.10   192.168.20.60     Normal         0.90   remote-access normal-behaviour   HIGH-SENSITIVITY          ALLOW
+
+Layer 4 Semantic Intent Complete!
+
+==================================================
+LAYER 5: POLICY & PATH REASONER
+==================================================
+
+Inspection checkpoint node added to graph
+Applying policies to all flows...
+Policy application complete!
+Updating Knowledge Graph edges with routing decisions...
+Updating Knowledge Graph nodes with routing summaries...
+
+==================================================
+POLICY & PATH REASONER SUMMARY
+==================================================
+
+Total flows processed: 5000
+
+Path Type Breakdown:
+  BLOCKED: 2454 flows (49.1%)
+  DIRECT: 1599 flows (32.0%)
+  REROUTED: 947 flows (18.9%)
+
+Policy Breakdown (which policy fired most):
+  Policy 1: 1560 flows (31.2%)
+  Policy 7: 1311 flows (26.2%)
+  Policy 6: 1098 flows (22.0%)
+  Policy 5: 655 flows (13.1%)
+  Policy 8: 250 flows (5.0%)
+  Policy 4: 45 flows (0.9%)
+  Policy 3: 42 flows (0.8%)
+  Policy 2: 39 flows (0.8%)
+
+Inspection Required:
+  Needs inspection : 947 flows
+  No inspection    : 4053 flows
+
+Node Routing Status:
+  MOSTLY-BLOCKED: 437 devices
+  MOSTLY-ALLOWED: 86 devices
+  MIXED: 86 devices
+  NO-TRAFFIC: 171 devices
+
+Top Block Reasons:
+  Dangerous behaviour detected: one-sided-flood: 657 flows
+  Dangerous behaviour detected: brute-force-attempt: 399 flows
+  Low trust score 0.15 rejected for MEDIUM-SENSITIVITY service: 286 flows
+  Dangerous behaviour detected: external-db-access: 255 flows
+  Low trust score 0.0 rejected for MEDIUM-SENSITIVITY service: 254 flows
+
+Decision Evolution Across All Layers:
+  Layer 3 DENY   : 3314
+  Layer 4 DENY   : 2047
+  Layer 5 BLOCKED: 2454
+  Layer 5 REROUTED:947
+  Layer 5 DIRECT : 1599
+
+Sample Routing Decisions:
+        Src IP          Dst IP      Label  Trust_Score    Behaviour_Tag  Policy_Applied Path_Type                                                   Path
+ 192.168.20.23   192.168.20.60     Normal         0.90 normal-behaviour               1    DIRECT                          192.168.20.23 → 192.168.20.60
+  203.0.113.66   192.168.3.130        DoS         0.30 normal-behaviour               5  REROUTED   203.0.113.66 → INSPECTION_CHECKPOINT → 192.168.3.130
+ 192.168.20.16   162.9.247.222     Normal         0.90 normal-behaviour               1    DIRECT                          192.168.20.16 → 162.9.247.222
+ 198.51.100.23   192.168.20.50      Probe         0.15 normal-behaviour               6   BLOCKED                                198.51.100.23 → BLOCKED
+96.159.250.203   192.168.3.130 Web-Attack         0.30 normal-behaviour               5  REROUTED 96.159.250.203 → INSPECTION_CHECKPOINT → 192.168.3.130
+ 192.168.20.14    192.168.20.2     Normal         0.80 normal-behaviour               1    DIRECT                           192.168.20.14 → 192.168.20.2
+ 192.168.20.17 131.119.194.139     Normal         0.90 normal-behaviour               1    DIRECT                        192.168.20.17 → 131.119.194.139
+ 192.168.20.28  107.24.168.185     Normal         0.90 normal-behaviour               1    DIRECT                         192.168.20.28 → 107.24.168.185
+ 192.168.20.15   23.150.71.173     Normal         0.90 normal-behaviour               1    DIRECT                          192.168.20.15 → 23.150.71.173
+ 192.168.20.10   192.168.20.60     Normal         0.90 normal-behaviour               1    DIRECT                          192.168.20.10 → 192.168.20.60
+
+Layer 5 Policy & Path Reasoner Complete!
+
+==================================================
+LAYER 6: SDN CONTROL PLANE
+==================================================
+
+Assigning virtual switches to devices...
+Total virtual switches deployed: 29
+  SW_192.168.20.10: 1 devices
+  SW_192.168.20.11: 1 devices
+  SW_192.168.20.12: 1 devices
+  SW_192.168.20.13: 1 devices
+  SW_192.168.20.14: 1 devices
+  SW_192.168.20.15: 1 devices
+  SW_192.168.20.16: 1 devices
+  SW_192.168.20.17: 1 devices
+  SW_192.168.20.18: 1 devices
+  SW_192.168.20.19: 1 devices
+  SW_192.168.20.2: 1 devices
+  SW_192.168.20.20: 1 devices
+  SW_192.168.20.21: 1 devices
+  SW_192.168.20.22: 1 devices
+  SW_192.168.20.23: 1 devices
+  SW_192.168.20.24: 1 devices
+  SW_192.168.20.25: 1 devices
+  SW_192.168.20.26: 1 devices
+  SW_192.168.20.27: 1 devices
+  SW_192.168.20.28: 1 devices
+  SW_192.168.20.29: 1 devices
+  SW_192.168.20.30: 1 devices
+  SW_192.168.20.50: 1 devices
+  SW_192.168.20.60: 1 devices
+  SW_192.168.20.70: 1 devices
+  SW_192.168.20.80: 1 devices
+  SW_192.168.3.130: 1 devices
+  SW_BORDER: 753 devices
+  SW_INSPECTION: 0 devices
+
+Generating flow rules for all decisions...
+Total flow rules generated: 5000
+Updating Knowledge Graph edges with flow rules...
+Building complete audit log...
+Audit log entries created: 5000
+Saving flow rules and audit log to CSV files...
+  flow_rules.csv saved
+  audit_log.csv saved
+
+
+************************************************************
+   FINAL SYSTEM REPORT
+   Knowledge-Graph-Grounded Zero Trust SDN
+************************************************************
+
+── SECTION 1: DATASET ──────────────────────────────────────
+  Datasets used      : Normal, OVS, Metasploitable-2
+  Total flows sampled: 5000
+  Normal flows       : 1686
+  OVS attack flows   : 1662
+  Meta attack flows  : 1652
+
+── SECTION 2: NETWORK ──────────────────────────────────────
+  Total devices (nodes)      : 780
+  Total connections (edges)  : 1403
+  Virtual switches deployed  : 29
+  Inspection checkpoints     : 1
+  Internal devices           : 27
+  External devices           : 753
+
+── SECTION 3: ZERO TRUST SCORING ───────────────────────────
+  Average trust score : 0.404
+  Highest trust score : 0.900
+  Lowest trust score  : 0.000
+  LOW risk devices    : 86
+  MEDIUM risk devices : 176
+  HIGH risk devices   : 518
+
+── SECTION 4: SEMANTIC INTENT ──────────────────────────────
+  Service tags assigned:
+    web-traffic: 2232 (44.6%)
+    unknown-service: 1136 (22.7%)
+    remote-access: 772 (15.4%)
+    database-access: 435 (8.7%)
+    dns-traffic: 295 (5.9%)
+    file-transfer: 129 (2.6%)
+    email-traffic: 1 (0.0%)
+  Behaviour tags assigned:
+    normal-behaviour: 2931 (58.6%)
+    one-sided-flood: 657 (13.1%)
+    brute-force-attempt: 399 (8.0%)
+    external-db-access: 255 (5.1%)
+    bot-like-traffic: 254 (5.1%)
+    data-burst: 254 (5.1%)
+    legacy-protocol-risk: 250 (5.0%)
+  Sensitivity breakdown:
+    LOW-SENSITIVITY: 2232 (44.6%)
+    MEDIUM-SENSITIVITY: 1432 (28.6%)
+    HIGH-SENSITIVITY: 1336 (26.7%)
+
+── SECTION 5: POLICY & ROUTING ─────────────────────────────
+  Total flow rules installed : 5000
+  Flows allowed (DIRECT)     : 1599
+  Flows rerouted (REROUTED)  : 947
+  Flows blocked (BLOCKED)    : 2454
+  Flows needing inspection   : 947
+
+  Policy breakdown:
+    Policy 1: 1560 flows (31.2%)
+    Policy 7: 1311 flows (26.2%)
+    Policy 6: 1098 flows (22.0%)
+    Policy 5: 655 flows (13.1%)
+    Policy 8: 250 flows (5.0%)
+    Policy 4: 45 flows (0.9%)
+    Policy 3: 42 flows (0.8%)
+    Policy 2: 39 flows (0.8%)
+
+── SECTION 6: CONTROL PLANE ─────────────────────────────────
+  Flow rules generated : 5000
+  DROP rules           : 2454
+  FORWARD rules        : 1599
+  REDIRECT rules       : 947
+
+  Rules per switch:
+    SW_192.168.3.130: 1690 rules installed
+    SW_BORDER: 1298 rules installed
+    SW_192.168.20.50: 925 rules installed
+    SW_192.168.20.60: 576 rules installed
+    SW_192.168.20.2: 294 rules installed
+    SW_192.168.20.70: 175 rules installed
+    SW_192.168.20.80: 42 rules installed
+
+── SECTION 7: DECISION EVOLUTION ────────────────────────────
+  This shows how decisions changed as each layer
+  added more intelligence to the system:
+
+  Layer 3 (Trust only):
+    DENY  : 3314 | ALLOW : 1560
+  Layer 4 (Trust + Semantics):
+    DENY  : 2047 | ALLOW : 1599 | FLAG: 1354
+  Layer 5 (Trust + Semantics + Policy):
+    BLOCKED: 2454 | DIRECT: 1599 | REROUTED: 947
+
+  Key insight: Layer 3 over-denied by 860 flows.
+  Semantic intent (Layer 4) rescued 860 flows
+  from blanket denial and gave them a
+  nuanced path decision instead.
+
+── SECTION 8: SAMPLE AUDIT LOG ─────────────────────────────
+  Showing 5 blocked and 3 allowed flows:
+
+  [RULE_00004] BLOCKED | Flow from 198.51.100.23 to 192.168.20.50 was dropped at SW_192.168.20.50. Trust score 0.15 | Service: unknown-service | Sensitivity: MEDIUM-SENSITIVITY | Behaviour: normal-behaviour | Policy 6 fired | Reason: Low trust score 0.15 rejected for MEDIUM-SENSITIVITY service
+
+  [RULE_00012] BLOCKED | Flow from 217.195.103.215 to 192.168.3.130 was dropped at SW_192.168.3.130. Trust score 0.0 | Service: web-traffic | Sensitivity: LOW-SENSITIVITY | Behaviour: one-sided-flood | Policy 7 fired | Reason: Dangerous behaviour detected: one-sided-flood
+
+  [RULE_00015] BLOCKED | Flow from 86.5.194.121 to 192.168.3.130 was dropped at SW_192.168.3.130. Trust score 0.0 | Service: web-traffic | Sensitivity: LOW-SENSITIVITY | Behaviour: one-sided-flood | Policy 7 fired | Reason: Dangerous behaviour detected: one-sided-flood
+
+  [RULE_00017] BLOCKED | Flow from 198.51.100.23 to 192.168.20.50 was dropped at SW_192.168.20.50. Trust score 0.15 | Service: unknown-service | Sensitivity: MEDIUM-SENSITIVITY | Behaviour: normal-behaviour | Policy 6 fired | Reason: Low trust score 0.15 rejected for MEDIUM-SENSITIVITY service
+
+  [RULE_00018] BLOCKED | Flow from 136.130.90.30 to 192.168.20.50 was dropped at SW_192.168.20.50. Trust score 0.3 | Service: database-access | Sensitivity: HIGH-SENSITIVITY | Behaviour: external-db-access | Policy 7 fired | Reason: Dangerous behaviour detected: external-db-access
+
+  [RULE_00001] ALLOWED | Flow from 192.168.20.23 to 192.168.20.60 forwarded directly. Trust score 0.9 | Service: remote-access | Sensitivity: HIGH-SENSITIVITY | Behaviour: normal-behaviour | Policy 1 fired
+
+  [RULE_00003] ALLOWED | Flow from 192.168.20.16 to 162.9.247.222 forwarded directly. Trust score 0.9 | Service: web-traffic | Sensitivity: LOW-SENSITIVITY | Behaviour: normal-behaviour | Policy 1 fired
+
+  [RULE_00006] ALLOWED | Flow from 192.168.20.14 to 192.168.20.2 forwarded directly. Trust score 0.8 | Service: dns-traffic | Sensitivity: MEDIUM-SENSITIVITY | Behaviour: normal-behaviour | Policy 1 fired
+
+
+── SECTION 9: OUTPUT FILES ──────────────────────────────────
+  flow_rules.csv  — All flow rules that would be
+                    installed on virtual switches
+  audit_log.csv   — Complete audit trail of every
+                    decision made by the system
+
+
+************************************************************
+   SYSTEM COMPLETE
+   All 6 layers operational
+   Knowledge Graph built and fully attributed
+   Zero Trust scoring active
+   Semantic intent layer active
+   Policy engine active
+   SDN control plane simulated
+************************************************************

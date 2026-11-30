@@ -1,0 +1,9 @@
+metric,No security,Rules only,"Learned, flow only",Learned + KG,Full system,GNN only,GNN + rules
+insider still reaches db (of 3),3,0,0,0,0,0,0
+brute force getting through (of 5),5,2 (0-4),0,0,0,0,0
+customers served during flood (of 5),5,5,5,5,5,5,5
+newpc web on reused IP (of 5),5,5,5,5,5,5,5
+legitimate requests ok %,100.0,99.3 (99.2-99.3),100.0,100.0,100.0,100.0 (99.9-100),100.0
+legitimate flows blocked,0,21.7 (20-24),0,0,0,0.7 (0-2),0
+GNN panics caught by guard,0,0,0,0,0,0,0
+blocks by behaviour rules %,-,96.4 (92.5-98.5),0.0,0.0,99.7 (99.5-99.8),0.0,99.5 (99.4-99.6)

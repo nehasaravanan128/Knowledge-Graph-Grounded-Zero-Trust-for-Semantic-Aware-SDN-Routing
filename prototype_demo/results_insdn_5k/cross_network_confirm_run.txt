@@ -1,0 +1,15 @@
+sample seed 7: all-attack accuracy 0.794; largest held-out hosts ['200.175.2.130', '192.168.20.133', '192.168.3.130', '192.168.20.134', '185.127.17.56']
+{'variant': 'InSDN only', 'accuracy': 0.737, 'balanced_acc': 0.601, 'f1': 0.834, 'attacks_caught': 0.832, 'false_alarms': 0.629, 'per_fold': '[0.604, 0.248, 1.0, 0.955, 0.993]'}
+{'variant': 'InSDN + CIC', 'accuracy': 0.853, 'balanced_acc': 0.907, 'f1': 0.898, 'attacks_caught': 0.815, 'false_alarms': 0.002, 'per_fold': '[0.566, 0.999, 0.994, 0.96, 0.999]'}
+sample seed 123: all-attack accuracy 0.799; largest held-out hosts ['200.175.2.130', '192.168.20.133', '192.168.3.130', '185.127.17.56', '192.168.20.134']
+{'variant': 'InSDN only', 'accuracy': 0.748, 'balanced_acc': 0.624, 'f1': 0.841, 'attacks_caught': 0.832, 'false_alarms': 0.585, 'per_fold': '[0.603, 0.307, 0.994, 0.993, 0.981]'}
+{'variant': 'InSDN + CIC', 'accuracy': 0.845, 'balanced_acc': 0.889, 'f1': 0.893, 'attacks_caught': 0.815, 'false_alarms': 0.037, 'per_fold': '[0.576, 0.96, 0.972, 0.996, 0.97]'}
+sample seed 2026: all-attack accuracy 0.806; largest held-out hosts ['200.175.2.130', '192.168.20.133', '192.168.3.130', '192.168.20.134', '185.127.17.56']
+{'variant': 'InSDN only', 'accuracy': 0.738, 'balanced_acc': 0.599, 'f1': 0.836, 'attacks_caught': 0.826, 'false_alarms': 0.629, 'per_fold': '[0.605, 0.298, 0.998, 0.942, 0.978]'}
+{'variant': 'InSDN + CIC', 'accuracy': 0.836, 'balanced_acc': 0.877, 'f1': 0.888, 'attacks_caught': 0.81, 'false_alarms': 0.056, 'per_fold': '[0.575, 0.937, 0.975, 0.952, 1.0]'}
+
+mean of 3 fresh samples:
+             accuracy  balanced_acc     f1  attacks_caught  false_alarms
+variant                                                                 
+InSDN + CIC     0.845         0.891  0.893           0.813         0.032
+InSDN only      0.741         0.608  0.837           0.830         0.614

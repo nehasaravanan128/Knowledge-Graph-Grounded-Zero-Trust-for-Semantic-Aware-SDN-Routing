@@ -1,0 +1,4 @@
+,f1,recall,false_alarm_all,false_alarm_victim_flows,victim_flows
+A: current (uses destination node),0.997,1.0,0.026,0.049,1325.0
+B: source-centric head,0.997,1.0,0.023,0.057,1325.0
+"C: source-centric, NIC-only message passing",0.998,1.0,0.02,0.057,1325.0

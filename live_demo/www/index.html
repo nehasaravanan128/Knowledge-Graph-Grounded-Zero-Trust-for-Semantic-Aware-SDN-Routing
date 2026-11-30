@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KG Zero Trust Live</title>
+<style>
+  :root { --bg:#f6f7f9; --panel:#fff; --ink:#1b1f24; --muted:#667085; --line:#e4e7ec;
+          --ok:#1a7f4b; --warn:#b26b00; --bad:#c0262d; --info:#2f5bd3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1216; --panel:#171b21; --ink:#e6e8eb; --muted:#98a2b3; --line:#2a2f37;
+            --ok:#3ccf8e; --warn:#f0a43a; --bad:#ff6b6b; --info:#7aa2ff; } }
+  * { box-sizing:border-box } body { margin:0; background:var(--bg); color:var(--ink);
+    font:14px/1.4 system-ui,-apple-system,Segoe UI,sans-serif }
+  header { padding:14px 20px; display:flex; flex-wrap:wrap; gap:18px; align-items:baseline;
+    border-bottom:1px solid var(--line); background:var(--panel) }
+  h1 { font-size:18px; margin:0 } .muted { color:var(--muted) }
+  .stats { display:flex; gap:16px; flex-wrap:wrap } .stat b { font-size:18px; display:block }
+  main { display:grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap:14px; padding:14px 20px }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; padding:14px 16px } }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 14px; min-width:0 }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:0 0 8px }
+  table { width:100%; border-collapse:collapse; font-size:13px } td,th { padding:5px 6px;
+    border-bottom:1px solid var(--line); text-align:left; white-space:nowrap } th { color:var(--muted); font-weight:500 }
+  .bar { width:90px; height:8px; background:var(--line); border-radius:4px; overflow:hidden; display:inline-block; vertical-align:middle }
+  .bar i { display:block; height:100% }
+  .LOW { color:var(--ok) } .MEDIUM { color:var(--warn) } .HIGH { color:var(--bad) }
+  .DIRECT { color:var(--ok) } .REROUTED { color:var(--warn) } .BLOCKED, .QUARANTINE { color:var(--bad) }
+  .pill { font-size:11px; padding:1px 6px; border-radius:9px; border:1px solid currentColor }
+  #graph { width:100%; height:560px } .feed { max-height:330px; overflow:auto; font-size:12.5px }
+  .feed div { padding:5px 0; border-bottom:1px solid var(--line) } .scroll { overflow-x:auto }
+</style>
+</head>
+<body>
+<header>
+  <h1>Knowledge-Graph Zero Trust &mdash; live SDN</h1>
+  <span class="muted" id="meta">waiting for controller&hellip;</span>
+  <div class="stats" id="stats"></div>
+</header>
+<main>
+  <section><h2>Network Knowledge Graph</h2><svg id="graph"></svg>
+    <div class="muted" style="font-size:12px">Node colour = device trust. Edge colour = how its flows are routed.
+      Dashed ring = cold start. Red ring = quarantined.</div></section>
+  <section><h2>Decisions &amp; enforcement (audit log)</h2><div class="feed" id="feed"></div></section>
+  <section class="scroll"><h2>Devices (IP @ MAC)</h2><table id="devices"></table></section>
+  <section><h2>Quarantine (OpenFlow drop rules)</h2><div id="quar" class="feed"></div></section>
+  <section><h2>Operator intent (intents.txt)</h2><div id="intents" class="feed"></div></section>
+</main>
+<script>
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const trustColor = t => t >= 0.7 ? css('--ok') : t >= 0.4 ? css('--warn') : css('--bad');
+const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const col = d => (d.role === 'server' || d.role === 'inspection') ? 0.5 : d.ip.startsWith('192.168.') ? 0.12 : 0.88;
+
+function drawGraph(s) {
+  const svg = document.getElementById('graph'), W = svg.clientWidth, H = svg.clientHeight;
+  const devs = s.devices.filter(d => s.edges.some(e => e.src === d.id || e.dst === d.id)).slice(0, 60);
+  const byCol = {}; devs.forEach(d => (byCol[col(d)] ||= []).push(d));
+  const pos = {};
+  for (const [c, list] of Object.entries(byCol)) list.forEach((d, i) =>
+    pos[d.id] = [c * W, (i + 1) * H / (list.length + 1)]);
+  let out = '';
+  for (const e of s.edges) {
+    const a = pos[e.src], b = pos[e.dst]; if (!a || !b) continue;
+    const p = e.paths.BLOCKED ? 'BLOCKED' : e.paths.REROUTED ? 'REROUTED' : 'DIRECT';
+    const col = p === 'BLOCKED' ? css('--bad') : p === 'REROUTED' ? css('--warn') : css('--ok');
+    out += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${col}"
+             stroke-opacity=".55" stroke-width="${Math.min(1 + Math.log2(e.flows + 1), 6)}"/>`;
+  }
+  for (const d of devs) {
+    const [x, y] = pos[d.id];
+    out += `<circle cx="${x}" cy="${y}" r="7" fill="${trustColor(d.trust)}"
+             stroke="${d.quarantined ? css('--bad') : css('--ink')}" stroke-width="${d.quarantined ? 4 : 1}"
+             ${d.cold ? 'stroke-dasharray="3 2"' : ''}><title>${esc(d.id)} trust ${d.trust}</title></circle>
+            <text x="${x + (x > W / 2 ? -13 : 13)}" y="${y + 4}" fill="${css('--ink')}"
+             font-size="10" text-anchor="${x > W / 2 ? 'end' : 'start'}">${esc(d.host !== '?' ? d.host : d.ip)}</text>`;
+  }
+  svg.innerHTML = out;
+}
+
+function render(s) {
+  document.getElementById('meta').textContent =
+    `mode: ${s.mode} · config: ${s.config} · trust model: ${s.model} · up ${s.uptime}s`;
+  const c = s.counts;
+  document.getElementById('stats').innerHTML = [['flows seen', c.flows_seen], ['→ direct', c.DIRECT],
+    ['→ inspection', c.REROUTED], ['→ blocked', c.BLOCKED], ['quarantines', c.quarantines]]
+    .map(([k, v]) => `<div class="stat"><b>${v}</b><span class="muted">${k}</span></div>`).join('');
+  drawGraph(s);
+  const devs = [...s.devices].filter(d => d.role !== 'server' && d.role !== 'inspection')
+    .sort((a, b) => a.trust - b.trust).slice(0, 25);
+  document.getElementById('devices').innerHTML =
+    '<tr><th>host</th><th>device</th><th>trust</th><th>risk</th><th>state</th></tr>' +
+    devs.map(d => `<tr><td>${esc(d.host)}</td><td class="muted">${esc(d.id)}</td>
+      <td><span class="bar"><i style="width:${d.trust * 100}%;background:${trustColor(d.trust)}"></i></span> ${d.trust.toFixed(2)}</td>
+      <td class="${d.risk}">${d.risk}</td>
+      <td>${d.quarantined ? '<span class="pill BLOCKED">quarantined</span>' : d.cold ? '<span class="pill muted">cold start</span>' : ''}</td></tr>`).join('');
+  document.getElementById('feed').innerHTML = s.audit.map(a =>
+    `<div><span class="muted">${esc(a.time)}</span> <b class="${esc(a.path)}">${esc(a.path)}</b>
+     ${esc(a.host)} <span class="muted">${esc(a.device)}</span> → ${esc(a.dst)}
+     ${a.policy !== '-' ? `<span class="pill">policy ${esc(a.policy)}</span>` : ''}<br>
+     <span class="muted">${esc(a.reason)}${a.behaviour && a.behaviour !== 'normal-behaviour' ? ' · ' + esc(a.behaviour) : ''}</span></div>`).join('')
+    || '<span class="muted">no enforcement decisions yet</span>';
+  document.getElementById('quar').innerHTML = s.quarantine.map(q =>
+    `<div><b class="BLOCKED">${esc(q.who)}</b> <span class="muted">${q.seconds_left}s left</span><br>${esc(q.reason)}</div>`).join('')
+    || '<span class="muted">nobody quarantined</span>';
+}
+
+function renderIntents(s) {
+  const lines = (s.intents || []).filter(l => !l.startsWith('group') && !l.startsWith('service'));
+  document.getElementById('intents').innerHTML = lines.map(l => `<div>${esc(l)}</div>`).join('')
+    || '<span class="muted">no intents loaded</span>';
+}
+
+async function tick() {
+  try { const r = await fetch('state.json?' + Date.now());
+        if (r.ok) { const s = await r.json(); render(s); renderIntents(s); } } catch (e) {}
+  setTimeout(tick, 1000);
+}
+tick();
+</script>
+</body>
+</html>

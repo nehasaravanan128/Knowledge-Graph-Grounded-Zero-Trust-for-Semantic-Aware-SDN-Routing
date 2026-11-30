@@ -1,0 +1,21 @@
+first and last pairs: [('Flow Duration', 'Flow Duration'), ('Tot Fwd Pkts', 'Total Fwd Packets'), ('Tot Bwd Pkts', 'Total Backward Packets')] [('Idle Std', 'Idle Std'), ('Idle Max', 'Idle Max'), ('Idle Min', 'Idle Min')]
+84 features; test 5000 (0.797 attack, the all-attack accuracy)
+  CIC 30k: fold 1/5 done
+  CIC 30k: fold 2/5 done
+  CIC 30k: fold 3/5 done
+  CIC 30k: fold 4/5 done
+  CIC 30k: fold 5/5 done
+{'variant': 'Random forest, 76 features, CIC 30k', 'accuracy': 0.801, 'balanced_acc': 0.856, 'f1': 0.859, 'attacks_caught': 0.763, 'false_alarms': 0.051, 'per_fold': '[0.563, 0.939, 0.753, 0.962, 0.999]'}
+{'variant': 'Gradient boosting, 76 features, CIC 30k', 'accuracy': 0.835, 'balanced_acc': 0.869, 'f1': 0.887, 'attacks_caught': 0.812, 'false_alarms': 0.075, 'per_fold': '[0.58, 0.91, 0.948, 0.966, 0.999]'}
+{'variant': 'MLP, 76 features, CIC 30k', 'accuracy': 0.75, 'balanced_acc': 0.742, 'f1': 0.828, 'attacks_caught': 0.755, 'false_alarms': 0.271, 'per_fold': '[0.41, 0.675, 0.981, 0.987, 0.999]'}
+{'variant': 'Averaged scores, 76 features, CIC 30k', 'accuracy': 0.805, 'balanced_acc': 0.828, 'f1': 0.865, 'attacks_caught': 0.788, 'false_alarms': 0.132, 'per_fold': '[0.504, 0.842, 0.982, 0.963, 0.999]'}
+  CIC 120k: fold 1/5 done
+  CIC 120k: fold 2/5 done
+  CIC 120k: fold 3/5 done
+  CIC 120k: fold 4/5 done
+  CIC 120k: fold 5/5 done
+{'variant': 'Random forest, 76 features, CIC 120k', 'accuracy': 0.78, 'balanced_acc': 0.846, 'f1': 0.842, 'attacks_caught': 0.734, 'false_alarms': 0.041, 'per_fold': '[0.53, 0.951, 0.681, 0.962, 0.999]'}
+{'variant': 'Gradient boosting, 76 features, CIC 120k', 'accuracy': 0.834, 'balanced_acc': 0.882, 'f1': 0.885, 'attacks_caught': 0.802, 'false_alarms': 0.038, 'per_fold': '[0.551, 0.954, 0.955, 0.965, 0.999]'}
+{'variant': 'MLP, 76 features, CIC 120k', 'accuracy': 0.802, 'balanced_acc': 0.801, 'f1': 0.866, 'attacks_caught': 0.802, 'false_alarms': 0.2, 'per_fold': '[0.531, 0.761, 0.996, 0.965, 0.999]'}
+{'variant': 'Averaged scores, 76 features, CIC 120k', 'accuracy': 0.809, 'balanced_acc': 0.833, 'f1': 0.868, 'attacks_caught': 0.792, 'false_alarms': 0.127, 'per_fold': '[0.506, 0.848, 0.996, 0.965, 0.999]'}
+saved results_insdn_5k/cross_network_rich.csv

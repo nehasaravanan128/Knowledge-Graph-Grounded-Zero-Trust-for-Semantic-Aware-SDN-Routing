@@ -1,0 +1,7 @@
+,accuracy,precision,recall,f1,roc_auc
+"MLP, flow features only",0.996,0.997,0.998,0.997,0.999
+MLP + hand-made graph features,0.999,0.999,1.0,1.0,1.0
+GNN (GraphSAGE),1.0,1.0,0.999,1.0,1.0
+"MLP, flow only - past->future",0.844,0.697,1.0,0.821,0.998
+MLP + graph feats - past->future,0.962,0.904,1.0,0.95,0.95
+GNN - past->future,0.997,0.991,1.0,0.995,0.997

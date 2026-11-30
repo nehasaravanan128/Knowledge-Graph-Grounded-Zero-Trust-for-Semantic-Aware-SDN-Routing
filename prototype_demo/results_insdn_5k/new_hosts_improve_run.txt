@@ -1,0 +1,19 @@
+343,889 flows; test sample 5000; all-attack answer: accuracy 0.797, balanced 0.500, F1 0.887
+largest held-out hosts: ['200.175.2.130', '192.168.20.133', '192.168.3.130', '192.168.20.134', '185.127.17.56']
+{'variant': 'Gradient boosting, all features, threshold 0.5', 'accuracy': 0.705, 'balanced_acc': 0.517, 'f1': 0.819, 'attacks_caught': 0.835, 'false_alarms': 0.8, 'per_fold': '[0.592, 0.048, 0.996, 0.998, 0.994]'}
+{'variant': 'Gradient boosting, all features, tuned threshold', 'accuracy': 0.565, 'balanced_acc': 0.427, 'f1': 0.707, 'attacks_caught': 0.66, 'false_alarms': 0.805, 'per_fold': '[0.159, 0.042, 0.996, 0.998, 0.994]'}
+{'variant': 'Gradient boosting, no fingerprints, threshold 0.5', 'accuracy': 0.65, 'balanced_acc': 0.483, 'f1': 0.777, 'attacks_caught': 0.764, 'false_alarms': 0.798, 'per_fold': '[0.428, 0.044, 0.996, 0.981, 0.999]'}
+{'variant': 'Gradient boosting, no fingerprints, tuned threshold', 'accuracy': 0.647, 'balanced_acc': 0.481, 'f1': 0.774, 'attacks_caught': 0.761, 'false_alarms': 0.798, 'per_fold': '[0.428, 0.044, 0.996, 0.963, 0.999]'}
+{'variant': 'Random forest, all features, threshold 0.5', 'accuracy': 0.729, 'balanced_acc': 0.678, 'f1': 0.818, 'attacks_caught': 0.763, 'false_alarms': 0.407, 'per_fold': '[0.434, 0.512, 0.996, 0.965, 0.999]'}
+{'variant': 'Random forest, all features, tuned threshold', 'accuracy': 0.536, 'balanced_acc': 0.411, 'f1': 0.681, 'attacks_caught': 0.621, 'false_alarms': 0.799, 'per_fold': '[0.43, 0.042, 0.391, 0.913, 0.999]'}
+{'variant': 'Random forest, no fingerprints, threshold 0.5', 'accuracy': 0.662, 'balanced_acc': 0.636, 'f1': 0.762, 'attacks_caught': 0.679, 'false_alarms': 0.407, 'per_fold': '[0.431, 0.512, 0.596, 0.976, 0.999]'}
+{'variant': 'Random forest, no fingerprints, tuned threshold', 'accuracy': 0.56, 'balanced_acc': 0.426, 'f1': 0.703, 'attacks_caught': 0.652, 'false_alarms': 0.799, 'per_fold': '[0.427, 0.042, 0.544, 0.909, 0.998]'}
+  GNN fold 1/5 done
+  GNN fold 2/5 done
+  GNN fold 3/5 done
+  GNN fold 4/5 done
+  GNN fold 5/5 done
+{'variant': 'GNN, all features, threshold 0.5', 'accuracy': 0.621, 'balanced_acc': 0.463, 'f1': 0.754, 'attacks_caught': 0.729, 'false_alarms': 0.803, 'per_fold': '[0.329, 0.041, 1.0, 1.0, 0.995]'}
+{'variant': 'STRICT gradient boosting, all features, tuned threshold', 'accuracy': 0.654, 'balanced_acc': 0.484, 'f1': 0.78, 'attacks_caught': 0.771, 'false_alarms': 0.802, 'per_fold': '[0.435, 0.042, 0.996, 0.994, 0.999]'}
+{'variant': 'STRICT gradient boosting, no fingerprints, tuned threshold', 'accuracy': 0.521, 'balanced_acc': 0.402, 'f1': 0.667, 'attacks_caught': 0.603, 'false_alarms': 0.799, 'per_fold': '[0.251, 0.042, 0.591, 0.963, 0.999]'}
+saved results_insdn_5k/new_hosts_improve.csv

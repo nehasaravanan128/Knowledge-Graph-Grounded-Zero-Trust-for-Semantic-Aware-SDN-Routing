@@ -1,0 +1,6 @@
+,accuracy,precision,recall,f1,roc_auc,false_alarm_rate,errors
+baseline: call everything normal,0.641,0.0,0.0,0.0,0.5,0.0,538.0
+baseline: call everything attack,0.359,0.359,1.0,0.528,0.5,1.0,962.0
+"GNN, published test (mean of 5 seeds)",0.998,0.994,1.0,0.997,0.999,0.003,3.0
+"GNN, no peeking (mean of 5 seeds)",0.998,0.994,1.0,0.997,1.0,0.004,3.4
+"GNN, SHUFFLED training labels (mean of 3)",0.255,0.245,0.667,0.359,0.147,0.976,1117.667

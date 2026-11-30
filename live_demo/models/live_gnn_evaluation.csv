@@ -1,0 +1,2 @@
+,precision,recall,f1,roc_auc,false_alarm_rate
+GNN (GraphSAGE),0.994,1.0,0.997,0.992,0.026

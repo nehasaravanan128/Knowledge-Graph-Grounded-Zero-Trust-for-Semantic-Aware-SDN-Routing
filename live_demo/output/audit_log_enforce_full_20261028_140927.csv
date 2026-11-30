@@ -1,0 +1,1009 @@
+time,device,host,dst,service,sensitivity,behaviour,flow_trust,device_trust,cold_start,policy,path,openflow_action,reason
+14:09:36,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect email
+14:09:36,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:37,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:37,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:37,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:37,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:37,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:37,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:37,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:37,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:37,192.168.20.21@02:00:c0:a8:14:15,pc7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:37,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect email
+14:09:38,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:38,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect email
+14:09:38,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.699,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+14:09:38,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:38,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:38,192.168.20.25@02:00:c0:a8:14:19,pc11,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect email
+14:09:38,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:39,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:39,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.623,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect email
+14:09:39,203.0.113.8@02:00:cb:00:71:08,customer4,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.625,True,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:09:39,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.20.50:3306,db,HIGH,normal-behaviour,0.989,0.622,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.71)
+14:09:39,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.3.25:25,email,MEDIUM,normal-behaviour,0.999,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,203.0.113.7@02:00:cb:00:71:07,customer3,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.748,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:39,192.168.20.24@02:00:c0:a8:14:18,pc10,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:39,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:39,203.0.113.9@02:00:cb:00:71:09,customer5,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:39,192.168.20.25@02:00:c0:a8:14:19,pc11,192.168.3.25:25,email,MEDIUM,normal-behaviour,0.999,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:39,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.50:3306,db,HIGH,normal-behaviour,0.978,0.619,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.71)
+14:09:39,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:39,203.0.113.8@02:00:cb:00:71:08,customer4,192.168.3.11:80,web,LOW,normal-behaviour,0.939,0.688,True,1,DIRECT,FORWARD,trust 0.75 high
+14:09:39,192.168.20.11@02:00:c0:a8:14:0b,pc1,192.168.3.25:25,email,MEDIUM,normal-behaviour,0.998,0.698,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:39,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect email
+14:09:39,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:39,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:40,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.696,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+14:09:40,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:40,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.698,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+14:09:40,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.624,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect dns
+14:09:40,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect dns
+14:09:40,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.623,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect email
+14:09:41,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.698,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.3.25:25,email,MEDIUM,normal-behaviour,0.999,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,203.0.113.5@02:00:cb:00:71:05,customer1,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,203.0.113.6@02:00:cb:00:71:06,customer2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,203.0.113.7@02:00:cb:00:71:07,customer3,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.746,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:41,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.783,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:41,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.748,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:41,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:41,192.168.20.22@02:00:c0:a8:14:16,pc8,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.749,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:41,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,203.0.113.11@02:00:cb:00:71:0b,customer7,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.7,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,203.0.113.9@02:00:cb:00:71:09,customer5,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:41,203.0.113.12@02:00:cb:00:71:0c,customer8,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,203.0.113.10@02:00:cb:00:71:0a,customer6,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:41,203.0.113.5@02:00:cb:00:71:05,customer1,192.168.3.11:80,web,LOW,normal-behaviour,0.971,0.694,True,1,DIRECT,FORWARD,trust 0.76 high
+14:09:41,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.62,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect email
+14:09:41,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.7,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect email
+14:09:41,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.622,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.62 medium: inspect email
+14:09:41,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.698,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:42,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.783,False,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.78)
+14:09:42,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.699,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+14:09:42,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.696,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect email
+14:09:42,192.168.20.25@02:00:c0:a8:14:19,pc11,192.168.20.80:445,file,HIGH,normal-behaviour,,0.621,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:42,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect email
+14:09:43,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.695,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:43,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.748,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,203.0.113.6@02:00:cb:00:71:06,customer2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:43,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,0.999,0.697,True,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:09:43,192.168.20.16@02:00:c0:a8:14:10,pc6,192.168.20.50:3306,db,HIGH,normal-behaviour,0.999,0.747,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,203.0.113.9@02:00:cb:00:71:09,customer5,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:43,203.0.113.7@02:00:cb:00:71:07,customer3,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.747,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.748,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,192.168.20.23@02:00:c0:a8:14:17,pc9,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:43,192.168.20.43@02:00:c0:a8:14:2b,pc14,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.747,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,203.0.113.5@02:00:cb:00:71:05,customer1,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.78,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:43,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.3.25:25,email,MEDIUM,normal-behaviour,1.0,0.746,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,192.168.20.45@02:00:c0:a8:14:2d,pc16,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.746,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,192.168.20.25@02:00:c0:a8:14:19,pc11,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.697,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:43,203.0.113.12@02:00:cb:00:71:0c,customer8,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.749,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,203.0.113.10@02:00:cb:00:71:0a,customer6,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:43,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.3.25:25,email,MEDIUM,normal-behaviour,0.999,0.625,True,1,DIRECT,FORWARD,trust 0.72 high
+14:09:43,203.0.113.11@02:00:cb:00:71:0b,customer7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.699,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:43,203.0.113.6@02:00:cb:00:71:06,customer2,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.749,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:43,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.697,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.70 medium: inspect dns
+14:09:43,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.623,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:43,192.168.20.27@02:00:c0:a8:14:1b,admin2,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.78,False,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.78)
+14:09:43,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.694,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.69 medium: inspect dns
+14:09:44,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.694,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:44,192.168.20.41@02:00:c0:a8:14:29,pc12,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.744,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.74)
+14:09:45,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.746,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:45,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.783,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:45,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.20.50:3306,db,HIGH,normal-behaviour,0.998,0.697,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.77)
+14:09:45,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.744,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:45,192.168.20.14@02:00:c0:a8:14:0e,pc4,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.781,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:45,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.692,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:45,192.168.20.13@02:00:c0:a8:14:0d,pc3,192.168.20.50:3306,db,HIGH,normal-behaviour,0.999,0.745,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:45,203.0.113.11@02:00:cb:00:71:0b,customer7,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.784,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:46,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.693,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.69 medium: inspect email
+14:09:46,192.168.20.17@02:00:c0:a8:14:11,admin1,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.778,False,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.78)
+14:09:46,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,,0.62,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:46,192.168.20.15@02:00:c0:a8:14:0f,pc5,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.782,False,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.78)
+14:09:47,192.168.20.42@02:00:c0:a8:14:2a,pc13,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.742,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.74)
+14:09:47,192.168.20.99@02:00:c0:a8:14:63,newpc,192.168.3.11:80,web,LOW,normal-behaviour,1.0,0.746,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:47,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,0.999,0.744,True,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:09:47,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.696,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:47,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.689,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.69 medium: inspect dns
+14:09:48,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.743,True,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:09:49,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.74,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:49,192.168.20.12@02:00:c0:a8:14:0c,pc2,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.778,False,1,DIRECT,FORWARD,trust 0.83 high
+14:09:50,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.20.80:445,file,HIGH,normal-behaviour,,0.617,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:50,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.777,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:09:51,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.20.80:445,file,HIGH,normal-behaviour,1.0,0.694,True,1,DIRECT,FORWARD,trust 0.77 high
+14:09:53,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.803,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:09:53,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.20.2:53,dns,MEDIUM,normal-behaviour,,0.692,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.69 medium: inspect dns
+14:09:54,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,,0.686,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:09:55,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.823,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:09:55,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.20.2:53,dns,MEDIUM,normal-behaviour,1.0,0.742,True,1,DIRECT,FORWARD,trust 0.81 high
+14:09:55,192.168.20.44@02:00:c0:a8:14:2c,pc15,192.168.3.10:80,web,LOW,normal-behaviour,1.0,0.78,False,1,DIRECT,FORWARD,trust 0.84 high
+14:09:55,192.168.20.90@02:00:c0:a8:14:5a,printer,192.168.20.80:445,file,HIGH,normal-behaviour,0.999,0.739,True,1,DIRECT,FORWARD,trust 0.80 high
+14:09:57,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.854,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:00,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.863,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:04,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.871,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:05,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.88,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:21,file,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:110,email,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:53,dns,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:80,web,LOW,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:143,email,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:256,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:113,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:22,remote,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:199,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:23,remote,HIGH,legacy-protocol-risk,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:135,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:25,email,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:111,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:587,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:445,file,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:443,web,LOW,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:554,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:139,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:170,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:192,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:88,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:292,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:60,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:35,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:631,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:184,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:1,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:183,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:551,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:681,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:620,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:605,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:617,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:168,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:216,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:194,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:281,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:416,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:493,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:469,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:349,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:664,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:287,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:521,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:314,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:18,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:51,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:122,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:336,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:507,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:363,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:532,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:320,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:692,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:355,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:138,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:05,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:574,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:665,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:210,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:94,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:682,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:270,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:515,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:448,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:126,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:321,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:430,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:576,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:590,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:96,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:274,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:267,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:145,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:128,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:71,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:337,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:597,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:560,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:255,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:437,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:658,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:608,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:63,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:420,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:623,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:226,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:295,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:509,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:477,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:322,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:191,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:652,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:202,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:7,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:198,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:230,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:224,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:158,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:277,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:380,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:593,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:372,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:592,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:109,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:578,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:415,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:628,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:319,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:238,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:672,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:236,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:154,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:615,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:220,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:683,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:243,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:100,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:518,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:360,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:487,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:583,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:30,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:289,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:660,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:178,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:211,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:401,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:33,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:55,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:640,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:528,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:388,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:414,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:435,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:464,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:196,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:581,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:327,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:533,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:306,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:537,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:561,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:186,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:447,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:85,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:494,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:419,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:77,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:296,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:31,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:643,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:330,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:24,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:293,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:378,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:488,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:510,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:307,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:165,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:539,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:343,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:81,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:450,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:10,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:108,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:411,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:635,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:64,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:562,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:150,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:602,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:17,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:638,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:622,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:426,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:116,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:525,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:263,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:475,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:589,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:118,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:235,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:625,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:627,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:332,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:573,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:222,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:105,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:114,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:227,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:14,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:269,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:180,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:311,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:121,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:206,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:454,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:247,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:48,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:424,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:27,other,MEDIUM,normal-behaviour,,0.5,True,11,BLOCKED,DROP,intent: databases requires trust >= 0.8 (trust 0.50)
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:3306,db,HIGH,port-scan,0.029,0.382,True,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:3306,db,HIGH,port-scan,0.029,0.312,True,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:3306,db,HIGH,port-scan,0.029,0.265,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:21,file,HIGH,port-scan,0.323,0.273,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:22,remote,HIGH,port-scan,0.001,0.239,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:445,file,HIGH,port-scan,0.321,0.248,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,*,,,,,,,-,QUARANTINE,drop eth_src=02:00:c0:a8:14:1e ipv4_src=192.168.20.30 for 300s,device trust 0.25 < 0.25
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:655,other,MEDIUM,port-scan,,0.248,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:374,other,MEDIUM,port-scan,,0.248,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:308,other,MEDIUM,port-scan,,0.248,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:429,other,MEDIUM,port-scan,,0.248,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:671,other,MEDIUM,port-scan,,0.248,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:553,other,MEDIUM,port-scan,,0.248,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:06,192.168.20.30@02:00:c0:a8:14:1e,insider,192.168.20.50:317,other,MEDIUM,port-scan,,0.248,False,7,BLOCKED,DROP,dangerous behaviour: port-scan
+14:10:08,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.886,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:12,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.89,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:15,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.895,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:17,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.9,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:19,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.904,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:21,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.908,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:24,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:25,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.911,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:25,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:26,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:27,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:28,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.913,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:28,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:29,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:30,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:31,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.916,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:31,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:32,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:33,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:34,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:35,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.917,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:36,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:37,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:38,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:39,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:39,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.918,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:40,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:41,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:42,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:42,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.92,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:43,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:44,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:45,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:45,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.922,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:46,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:47,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:47,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.924,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:48,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:49,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:50,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.926,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:50,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:51,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:52,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:53,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:54,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.926,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:54,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:55,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:55,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.929,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:56,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:57,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:58,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.933,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:10:58,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:10:59,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:00,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:01,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:02,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.933,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:02,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:03,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.936,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:03,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:04,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:05,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.937,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:06,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:07,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:08,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:09,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.937,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:09,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:10,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:10,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.937,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:11,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:12,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:12,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.94,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:13,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:13,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:14,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:15,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:16,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.943,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:16,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:17,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.944,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:17,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:18,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.947,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:18,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:19,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:20,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:21,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.947,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:21,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:22,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:23,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:24,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:25,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.947,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:25,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:27,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:28,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:28,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.947,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:29,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:30,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:31,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:32,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:32,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.947,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:33,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:34,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:35,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:35,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.947,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:36,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:37,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:38,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:38,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.947,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:39,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:40,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:41,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.948,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:41,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:42,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:43,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.948,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:43,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:44,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.949,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:44,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:44,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:45,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:46,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.95,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:46,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:47,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.95,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:47,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:48,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:50,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:51,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:51,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.952,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:52,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:53,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:54,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,brute-force-attempt,,0.5,True,7,BLOCKED,DROP,dangerous behaviour: brute-force-attempt
+14:11:55,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:55,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.952,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:56,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:57,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:58,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.952,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:11:58,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:11:59,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:00,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:01,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.952,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:01,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:02,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:02,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.953,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:03,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:04,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:05,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:05,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.954,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:06,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:07,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:08,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:09,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:09,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.954,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:10,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:11,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:12,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:13,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:13,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.953,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:14,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:15,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:16,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:17,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:18,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.952,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:19,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:19,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.952,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:20,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:21,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:22,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:23,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:23,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.954,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:24,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:25,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:26,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:26,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.954,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:29,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.954,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:31,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:31,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.954,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:32,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:32,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.955,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:33,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:34,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:35,198.51.100.23@02:00:c6:33:64:17,extatk,192.168.20.60:22,remote,HIGH,normal-behaviour,,0.5,True,10,BLOCKED,DROP,intent: only admins may reach shell:ssh
+14:12:36,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.956,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:37,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.956,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:37,103.84.188.24@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,*@02:00:c6:33:64:17,extatk,*,,,,,,,-,QUARANTINE,drop eth_src=02:00:c6:33:64:17 for 300s,one NIC sending from many IPs (spoofing)
+14:12:37,14.135.84.84@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,28.240.238.108@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,65.54.233.172@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,199.171.40.79@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.139.144.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,47.170.105.121@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,117.171.203.20@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,188.112.93.142@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.107.65.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,231.209.235.148@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,48.252.166.210@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,194.219.94.243@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,184.232.137.91@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,160.160.227.108@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,175.147.46.155@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,115.133.8.126@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,232.210.102.79@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,142.118.115.53@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.133.20.49@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,60.151.236.246@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,43.118.220.160@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,219.169.108.52@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,9.235.227.7@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,65.203.154.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,155.152.102.79@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,133.235.43.101@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,227.220.235.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,73.218.110.148@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,58.241.72.110@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,95.92.92.162@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.133.12.20@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,135.130.154.81@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,73.108.236.93@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,239.10.70.94@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.209.204.207@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,152.95.83.45@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,13.2.56.22@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,252.177.146.127@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,127.54.13.121@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,142.238.200.155@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,25.254.51.115@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,221.24.194.219@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,246.217.183.8@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,227.147.28.246@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,152.160.173.154@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,112.253.239.236@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,236.235.214.34@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,91.162.233.191@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,146.182.227.1@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,227.236.188.38@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,220.198.199.255@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,73.7.96.240@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,94.183.50.240@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,99.72.52.9@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,117.198.56.51@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,58.121.73.171@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,227.214.165.214@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,73.236.4.56@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,7.58.2.4@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.107.46.73@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,93.102.183.236@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,231.12.241.108@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,54.166.123.138@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,171.102.5.218@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,77.50.121.34@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,253.9.142.235@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,5.118.9.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,69.142.135.92@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,40.233.42.53@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,105.226.130.48@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,95.50.148.65@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,69.236.253.132@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,221.236.146.254@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,248.243.253.152@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,53.81.192.50@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,94.221.160.28@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,51.208.192.93@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.033,0.383,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,51.251.34.51@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,251.89.231.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,171.13.94.1@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,10.235.172.162@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,93.78.173.45@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,77.211.78.237@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,207.97.7.253@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,173.246.147.209@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,53.20.214.235@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,65.161.219.227@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,142.127.191.68@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,20.45.75.226@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,58.209.10.207@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,70.236.54.245@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,8.155.162.20@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,1.101.147.207@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,79.152.239.237@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,163.102.20.208@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,50.51.13.50@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,255.183.14.4@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,218.108.188.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,79.106.231.47@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,190.138.28.52@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,4.12.238.200@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,220.22.208.95@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,169.219.255.20@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,13.7.218.171@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,133.34.246.252@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,50.142.190.138@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,142.241.220.1@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,102.24.94.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,236.77.188.184@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.43.200.1@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,26.50.133.77@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,160.155.177.96@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.254.20.218@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,7.118.200.157@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,237.194.2.188@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,132.34.246.101@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,254.107.200.102@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,86.169.158.106@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,231.191.108.28@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,33.72.102.251@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,217.81.115.103@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,28.173.8.118@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,236.239.72.255@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,52.166.65.214@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,217.210.89.12@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.191.25.50@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,132.246.235.126@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,135.144.5.103@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,183.84.50.253@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,121.194.20.253@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,13.20.198.101@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.172.254.43@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,103.147.231.38@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,161.108.209.160@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,220.1.245.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,69.154.24.96@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,157.240.42.235@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,20.2.23.121@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,226.180.211.217@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,49.227.47.236@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,151.207.231.24@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,26.246.199.48@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,215.148.246.235@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,239.13.161.157@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,163.115.170.28@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,157.10.95.165@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,133.232.65.148@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,235.166.192.208@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,121.188.83.22@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,175.138.199.115@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,139.33.8.52@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,73.115.70.253@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,236.226.42.246@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,121.191.93.252@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,93.192.4.191@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,52.133.199.142@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,220.20.142.7@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,20.209.176.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,94.139.132.112@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.194.252.70@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,200.102.73.142@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,123.85.101.253@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,142.171.42.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.191.60.255@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,162.176.34.42@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,38.102.107.180@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,214.191.20.19@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,192.107.215.103@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,19.34.5.166@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,200.135.162.171@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,232.146.135.100@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,50.79.95.183@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,243.75.93.157@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,84.112.40.235@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,91.68.236.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,101.4.233.171@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,210.107.112.210@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,95.200.200.23@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,220.194.48.40@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,182.100.43.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,103.50.171.158@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.89.155.238@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,207.127.91.208@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,82.214.199.239@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,214.7.209.40@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,7.38.49.237@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,192.85.43.84@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,33.7.20.123@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,127.126.28.34@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,40.54.198.38@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,112.83.200.172@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.58.231.166@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,255.253.217.238@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,137.52.38.142@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,107.243.210.246@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,166.9.69.84@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.43.198.100@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,240.19.72.95@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,180.252.54.209@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,103.194.171.48@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,255.95.60.173@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,138.147.148.103@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,54.98.73.146@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,209.78.125.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,192.170.191.226@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,241.94.200.211@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,215.142.208.118@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,248.191.219.151@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,240.4.199.200@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,199.248.93.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,48.54.209.173@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,93.47.89.45@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,65.20.81.7@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,34.50.54.235@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,214.84.115.123@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,152.12.207.152@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,93.12.192.208@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,115.247.254.14@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,65.8.2.45@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.243.108.7@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,82.73.23.214@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,214.93.101.121@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,110.200.188.108@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,102.188.78.103@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,232.172.101.91@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,26.175.93.169@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,246.108.151.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,152.9.139.246@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,117.73.7.4@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,103.237.248.171@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,84.73.199.78@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,7.106.69.28@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,102.173.147.232@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,237.238.49.147@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,47.254.10.97@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,180.252.231.28@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.188.126.7@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,253.68.107.217@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,20.46.97.209@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,200.23.78.125@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,40.38.95.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,5.99.253.115@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,209.107.34.85@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,239.161.25.135@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,215.107.121.72@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,176.211.184.130@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,142.235.158.89@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,199.252.200.5@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,51.33.190.19@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,102.10.227.84@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,2.95.101.191@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,102.235.95.49@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.79.65.58@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,253.239.192.221@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,246.240.43.177@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,155.208.165.25@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,34.194.101.86@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,5.105.115.102@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,20.107.190.246@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,86.68.132.121@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,239.53.146.49@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,220.20.235.18@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,53.123.137.38@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,148.60.218.208@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,83.198.235.73@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,28.165.214.86@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,24.48.129.34@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,101.45.115.115@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,25.47.151.154@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,70.5.2.188@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,162.200.125.45@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,177.24.115.110@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,133.43.147.100@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,160.255.127.13@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,1.79.177.208@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,177.182.108.50@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,255.254.163.236@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.243.204.115@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,77.200.132.173@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,98.38.92.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,226.246.214.73@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.246.13.170@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,165.199.107.103@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,254.207.50.1@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,210.148.86.210@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,171.135.246.70@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,101.56.238.112@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,221.233.135.218@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,73.112.192.73@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,20.99.199.217@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,9.207.154.245@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,7.182.48.142@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,231.79.94.84@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,127.86.1.96@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,162.171.151.121@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,135.101.194.73@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,217.171.238.94@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,137.170.7.73@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,38.78.19.40@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,56.78.24.155@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,51.19.235.23@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,138.105.236.95@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,183.184.173.221@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,95.251.248.8@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,162.147.107.151@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.147.8.239@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,125.108.200.70@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.004,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,240.50.38.253@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,7.238.218.100@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,28.53.166.115@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,9.23.151.69@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,169.165.50.115@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.86.9.139@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,86.40.200.18@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,28.166.49.7@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,157.50.240.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.154.191.144@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,34.238.23.158@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,121.105.214.79@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,170.200.45.175@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,144.38.200.182@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,125.191.106.135@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,84.200.91.103@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,208.83.199.169@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,89.46.236.169@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,96.192.14.169@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,107.235.42.227@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,115.70.123.175@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,89.33.5.129@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,188.89.46.40@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,171.50.253.142@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,157.38.177.239@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,203.199.231.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,72.171.97.137@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,112.20.172.240@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,94.86.102.157@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,7.135.86.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,108.106.200.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,245.43.38.176@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.78.251.139@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,100.144.160.40@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,98.73.165.170@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,207.107.155.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,102.194.227.191@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,43.231.123.9@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,160.155.200.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,191.2.146.60@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,94.38.100.50@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,95.96.53.155@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,84.108.107.70@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,95.142.199.177@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,43.251.38.86@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,199.2.166.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,190.232.199.176@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,246.158.93.251@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,240.38.33.20@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,142.51.236.170@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,101.115.121.103@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,139.154.18.73@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,235.157.127.94@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,246.107.208.69@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,175.232.2.126@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,166.162.48.133@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,170.208.5.177@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,194.165.227.175@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,18.92.53.45@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,182.241.100.211@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,207.48.50.238@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,220.246.170.5@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,99.85.4.240@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,121.246.43.233@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,236.45.211.7@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,247.254.101.98@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,169.107.177.192@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,152.162.231.155@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,138.192.207.7@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,139.102.227.188@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,70.207.226.190@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,243.214.227.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.005,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,48.191.60.126@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,133.12.142.5@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,97.231.246.13@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,84.200.83.84@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.85.8.60@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.033,0.383,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,157.105.129.20@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.81.138.198@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,49.162.132.146@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,147.171.65.192@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,200.78.14.49@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,253.239.20.98@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,210.82.108.219@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,132.48.255.4@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,243.199.5.65@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,24.165.246.231@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,232.210.1.5@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,239.68.103.56@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,50.19.208.240@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,40.77.165.92@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,208.231.103.38@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,232.254.106.20@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,38.227.194.115@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,112.121.92.38@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.376,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:37,182.135.12.83@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.006,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.957,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:39,188.211.199.84@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,1.252.246.176@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,42.107.70.100@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,133.239.200.125@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,208.125.14.130@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,137.14.132.126@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,220.93.241.158@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,188.231.208.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,9.102.123.107@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,240.239.98.171@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,45.246.237.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,5.175.209.188@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,46.148.203.214@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,182.137.69.132@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,20.4.47.85@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,175.214.103.24@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,192.172.25.253@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,97.51.251.251@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,157.73.5.5@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,126.70.158.239@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,209.251.73.81@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,214.208.126.199@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,49.1.75.68@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,207.237.207.47@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,254.211.108.49@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,50.92.25.170@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,18.60.199.69@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,160.243.83.177@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,165.78.147.221@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,33.107.96.239@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,184.38.236.211@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:39,210.235.19.253@02:00:c6:33:64:17,extatk,192.168.3.10:80,web,LOW,ip-spoofing,0.007,0.377,True,7,BLOCKED,DROP,dangerous behaviour: ip-spoofing
+14:12:41,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.958,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:44,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.958,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:45,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.958,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:48,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.96,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:50,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.96,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:53,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.96,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.3.10:0,other,MEDIUM,normal-behaviour,,0.5,True,3,REROUTED,REDIRECT->INSPECTION+FORWARD,trust 0.50 medium: inspect other
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:12:55,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.96,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.20.50:3306,db,HIGH,normal-behaviour,,0.5,True,9,REROUTED,REDIRECT->INSPECTION+FORWARD,"cold-start probation: new device inspected, not dropped"
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.3.10:0,other,MEDIUM,normal-behaviour,0.963,0.616,True,1,DIRECT,FORWARD,trust 0.70 high
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.3.10:80,web,LOW,normal-behaviour,0.999,0.692,True,1,DIRECT,FORWARD,trust 0.77 high
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.3.10:80,web,LOW,normal-behaviour,0.999,0.743,False,1,DIRECT,FORWARD,trust 0.81 high
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.3.10:80,web,LOW,normal-behaviour,0.999,0.78,False,1,DIRECT,FORWARD,trust 0.83 high
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.3.10:80,web,LOW,normal-behaviour,0.999,0.807,False,1,DIRECT,FORWARD,trust 0.86 high
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.3.10:80,web,LOW,normal-behaviour,0.999,0.829,False,1,DIRECT,FORWARD,trust 0.87 high
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.20.50:3306,db,HIGH,normal-behaviour,0.845,0.83,False,1,DIRECT,FORWARD,trust 0.83 high
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.20.50:3306,db,HIGH,normal-behaviour,0.845,0.832,False,1,DIRECT,FORWARD,trust 0.83 high
+14:12:55,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.20.50:3306,db,HIGH,normal-behaviour,0.844,0.833,False,1,DIRECT,FORWARD,trust 0.84 high
+14:12:56,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.961,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:12:59,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.96,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:13:02,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.96,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:13:03,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.20.80:445,file,HIGH,normal-behaviour,,0.905,False,10,BLOCKED,DROP,intent: only fileshare_users may reach fileshare
+14:13:03,192.168.20.30@02:00:c0:a8:14:63,newpc,192.168.20.80:445,file,HIGH,normal-behaviour,,0.913,False,10,BLOCKED,DROP,intent: only fileshare_users may reach fileshare
+14:13:04,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.96,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:13:07,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.25:25,email,MEDIUM,normal-behaviour,,0.96,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+14:13:09,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.961,False,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *

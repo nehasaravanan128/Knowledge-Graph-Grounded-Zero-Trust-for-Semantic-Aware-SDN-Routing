@@ -1,0 +1,13 @@
+,accuracy,f1,recall,false_alarms,roc_auc
+"GNN, as published",1.0,1.0,1.0,0.0,1.0
+"GNN, source hosts never seen (pooled)",0.6906,0.8077544426494345,0.815967863419533,0.80039331366765,0.5237013946440513
+"GNN, flow features erased (structure only)",0.986,0.991,1.0,0.068,1.0
+"GNN, graph rewired at random (flow features only)",0.991,0.995,0.99,0.004,0.998
+"GNN, degree features erased",1.0,1.0,1.0,0.0,1.0
+"GNN, 1% of training labels",0.838,0.907,1.0,0.797,0.958
+"GNN, 5% of training labels",0.927,0.957,0.997,0.349,0.984
+"GNN, 25% of training labels",0.938,0.962,0.984,0.242,0.997
+"GNN, earliest 40% trains (gap before test)",0.999,0.999,0.999,0.0,1.0
+"GNN, SHUFFLED training labels",0.556,0.645,0.603,0.625,0.388
+"Decision tree, depth 1",0.886,0.926,0.896,0.154,0.871
+"Decision tree, depth 3",0.943,0.963,0.932,0.016,0.956

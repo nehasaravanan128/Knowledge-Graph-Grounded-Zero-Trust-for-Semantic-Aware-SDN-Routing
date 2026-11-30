@@ -1,0 +1,4 @@
+time,device,host,dst,service,sensitivity,behaviour,flow_trust,device_trust,cold_start,policy,path,openflow_action,reason
+08:35:56,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.5,True,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+08:35:56,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.5,True,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *
+08:35:56,198.18.0.5@02:00:c6:12:00:05,partner,192.168.3.10:80,web,LOW,normal-behaviour,,0.5,True,12,REROUTED,REDIRECT->INSPECTION+FORWARD,intent: inspect partners -> *

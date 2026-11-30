@@ -1,0 +1,6 @@
+configuration,insider still reaches db (of 3),brute force getting through (of 5),customers served during flood (of 5),newpc web on reused IP (of 5),legitimate requests ok %,legitimate flows blocked,blocks by learned/rule trust %,blocks by behaviour rules %
+No security,3,5,5,5,100.0,0,,
+"Rules only (slides, nothing learned)",0,2,5,5,99.1,27,2.1,97.8
+"Learned, flow features only",0,0,5,5,98.9,0,99.7,0.0
+Learned + knowledge graph,0,0,5,5,98.7,0,99.7,0.0
+Full system (learned + KG + rules),0,0,5,5,99.4,19,2.5,97.2

@@ -1,0 +1,30 @@
+# environments and editors
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# datasets (download separately, see README)
+cicids2017_data/
+insdn_data/
+*.zip
+
+# third party books and old slides
+*.pdf
+!conference_paper/*.pdf
+!final_report/*.pdf
+!final_slides/*.pdf
+!conference_paper/figures/*.pdf
+
+# personal documents
+cover_letter/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.synctex.gz

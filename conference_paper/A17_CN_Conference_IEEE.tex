@@ -1,0 +1,608 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+
+% house style: no words split across lines with a hyphen
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=2em
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+
+\title{Knowledge Graph Grounded Zero Trust for\\Semantic Aware SDN Routing}
+
+\author{\IEEEauthorblockN{1\textsuperscript{st} Neha Saravanan}
+\IEEEauthorblockA{\textit{Dept. of Artificial Intelligence \& Data Science} \\
+\textit{Amrita Vishwa Vidyapeetham}\\
+Coimbatore, India \\
+cb.ai.u4aid25039@cb.students.amrita.edu}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} Mortha Sathwik}
+\IEEEauthorblockA{\textit{Dept. of Artificial Intelligence \& Data Science} \\
+\textit{Amrita Vishwa Vidyapeetham}\\
+Coimbatore, India \\
+cb.ai.u4aid25032@cb.students.amrita.edu}
+\and
+\IEEEauthorblockN{3\textsuperscript{rd} Y. Pranavi Reddy}
+\IEEEauthorblockA{\textit{Dept. of Artificial Intelligence \& Data Science} \\
+\textit{Amrita Vishwa Vidyapeetham}\\
+Coimbatore, India \\
+cb.ai.u4aid25061@cb.students.amrita.edu}
+}
+
+\maketitle
+
+\begin{abstract}
+Perimeter security checks a device once and then keeps trusting it, even after it has been
+compromised. Zero Trust asks for every connection to be checked continuously, but in practice it
+runs on hand written rules that do not scale, cannot express what an operator actually wants,
+and are hard to explain. We built a software defined networking (SDN) controller in which one
+live network knowledge graph holds device identity, learned trust, operator intent and
+enforcement. Devices are identified by IP and MAC address, so a new user who receives an
+attacker's old DHCP address starts with a clean history. Trust is learned by a multilayer
+perceptron and by a GraphSAGE graph neural network (GNN). Operator policies such as ``isolate
+finance from engineering'' are written in a small intent language and compiled into graph
+constraints and OpenFlow rules. While auditing our own earlier prototype, we found that its trust
+score had been computed from the true label. Without the label, its rules caught only 52.6\% of
+the attacks in the InSDN dataset. On InSDN, the GNN reaches an F1 score of 0.995 when trained on
+past traffic and tested on future traffic, against 0.950 for an MLP with hand made graph features
+and 0.821 without them. On a live network of 39 hosts and 8 Open vSwitch switches, every
+configuration with learned trust stopped all attacks in three repeated runs and blocked no
+legitimate flow. The configuration with rules only let SSH brute force through in two of three
+runs and wrongly blocked 20 to 24 legitimate flows in every run. All nine checks of the intent
+layer passed.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Zero Trust, software defined networking, knowledge graphs, graph neural networks, intent based
+networking, OpenFlow
+\end{IEEEkeywords}
+
+\section{Introduction}
+Modern networks no longer have a trusted inside. Cloud services, IoT devices and remote users all
+share one fabric, and an attacker who gets past the perimeter once can move sideways through a
+network that keeps trusting the compromised machine. Traditional access control lists make this
+worse. They are written by hand, they check identity once, and every new device or service needs
+yet another rule.
+
+Zero Trust replaces the single check with continuous verification \cite{nist}. Every connection
+is judged on the current state of the device that makes it and on how sensitive its destination
+is. SDN makes this practical, because a central controller sees each new flow and decides how the
+switches treat it \cite{openflow, sdnsurvey}. What is still missing is a shared structure that
+connects three things: what the network looks like, how much each device should be trusted, and
+what the operator wants. Today these live in separate tools, and none of them can explain a
+decision.
+
+We use a network knowledge graph (NKG) as that shared structure. The controller rebuilds it from
+switch counters every two seconds. Every layer of the controller reads from it and writes back to
+it. Trust is learned from traffic instead of written as thresholds. Operator intent is compiled
+into graph constraints. Every enforcement decision goes back into the graph and into an audit log,
+so any block or reroute can be traced to the scores and intent lines that caused it.
+
+Our objectives were to (i) build a live NKG from OpenFlow telemetry, with devices identified by
+IP and MAC address; (ii) replace a rule based trust score with learned models, an MLP and a
+GraphSAGE GNN, and evaluate them honestly; (iii) handle new devices and reused DHCP addresses
+without trusting or punishing them unfairly; (iv) design an intent language and compile it into
+graph constraints and switch rules; and (v) measure the contribution of each part on a live
+network. Section~II reviews related work. Section~III describes the system, Section~IV the
+experiments, and Section~V the results. Section~VI discusses them and Section~VII concludes.
+
+\section{Related Work}
+Katsis and Bertino model SDN entities and transactions as a graph and learn least privilege
+policies from access patterns \cite{ztsdn}. This is the closest work to our trust engine, but its
+policies come from observed access, not from what a service means, and it has no intent layer.
+He et al. survey Zero Trust architectures, including designs built on SDN and on AI
+\cite{zts}. Leivadeas and Falkner survey intent based networking, covering how intent is
+translated, validated and assured \cite{ibn}. We reuse their vocabulary, but their survey does
+not propose a system that joins intent with trust.
+
+On the knowledge graph side, Zhou et al. encode meaning as graph structure for semantic
+communication \cite{kgsem}, and the KID system translates operator intent into knowledge graph
+queries with a digital twin \cite{kid}. A recent survey shows that knowledge driven deep learning
+scales to large 6G networks \cite{kg6g}. None of these works scores trust or enforces security
+decisions per flow.
+
+Table~\ref{tab:lit} compares the closest works by capability. Their results come from different
+tasks and data, so no shared accuracy figure exists.
+
+\begin{table}[t]
+\caption{Capability Comparison with Related Work}
+\label{tab:lit}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccc}
+\toprule
+Work & Learned & Graph & Intent & Live SDN & DHCP\\
+ & trust & & & enforcement & reuse\\
+\midrule
+ZT SDN \cite{ztsdn} & Yes & Yes & No & Yes & No\\
+IBN survey \cite{ibn} & No & No & Yes & No & No\\
+KID \cite{kid} & No & Yes & Yes & No & No\\
+Semantic comm. \cite{kgsem} & No & Yes & No & No & No\\
+\textbf{This work} & \textbf{Yes} & \textbf{Yes} & \textbf{Yes} & \textbf{Yes} & \textbf{Yes}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textit{Novelty.} Among the works we surveyed, ours is the only one that combines learned trust,
+a live knowledge graph, an intent language and real OpenFlow enforcement in one loop. It also
+keeps device identity correct when DHCP hands an address to a new machine, and it reports what
+went wrong when the system was run live, not only what went right.
+
+\section{System Design}
+\subsection{Architecture}
+The controller has six layers built around one graph (Fig.~\ref{fig:arch}). Telemetry builds the
+graph. Trust and semantics read it in parallel. The policy engine combines them, and enforcement
+turns the decision into OpenFlow rules and writes it back. A device's next flow is therefore judged
+against what has just happened.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+    every node/.style={font=\footnotesize, align=center},
+    box/.style={draw=blue!60!black, rounded corners=2pt, fill=blue!4, minimum height=10mm, inner sep=3pt, text width=33mm},
+    core/.style={box, fill=blue!14, line width=0.9pt},
+    arr/.style={-{Stealth[length=2mm]}, line width=0.6pt}]
+  \node[box] (l1) at (0,0) {\textbf{1\; Telemetry}\\per connection OpenFlow\\counters, every 2\,s};
+  \node[core] (l2) at (4.1,0) {\textbf{2\; Knowledge graph}\\devices are IP@MAC;\\flows are edges};
+  \node[box] (l3) at (8.2,0.85) {\textbf{3\; Trust}\\learned flow score\\(MLP or GNN)};
+  \node[box] (l4) at (8.2,-0.85) {\textbf{4\; Semantics + intent}\\tags; \texttt{intents.txt}\\as POLICY edges};
+  \node[box] (l5) at (12.3,0.85) {\textbf{5\; Policy}\\first match wins};
+  \node[box] (l6) at (12.3,-0.85) {\textbf{6\; Enforcement}\\forward, mirror, drop,\\quarantine, audit log};
+  \draw[arr] (l1) -- (l2);
+  \draw[arr] (l2.east) -- ++(0.25,0) |- (l3.west);
+  \draw[arr] (l2.east) -- ++(0.25,0) |- (l4.west);
+  \draw[arr] (l3) -- (l5);
+  \draw[arr] (l4.east) -- (l5.south west);
+  \draw[arr] (l5) -- (l6);
+  \draw[arr, blue!60!black] (l6.south) -- ++(0,-0.45) -| node[pos=0.25, below]{write back: device trust and graph updated} (l2.south);
+\end{tikzpicture}
+\caption{System architecture. Six layers share one network knowledge graph. Trust and intent read
+the same graph in parallel, and every enforcement decision is written back into it.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Telemetry and the Knowledge Graph}
+The core switch sends the first packet of each new IPv4 connection to the controller. The
+controller installs one exact match rule for that connection, with a 10\,s idle timeout. Every
+two seconds it reads the packet count, byte count and duration of each rule back from the switch.
+Rates are only computed once a flow has been seen for at least one second, because a flow polled a
+few milliseconds after it starts looks like a flood.
+
+A device is not an IP address. Live, the controller reads the source MAC address from the first
+packet, so a device is written as \texttt{IP@MAC}. On InSDN, which records no MAC addresses, we
+start a new lease session whenever an IP has been silent for 24\,h, which is one lease period
+\cite{dhcp}. A machine that is handed a previously malicious address therefore starts with no
+history.
+
+The graph also gives context that a single flow cannot. For each flow we compute, over the last
+10\,s, how many new flows, destination ports and destinations its source opened (scans and floods),
+how many flows went to the same port on the same host (brute force), how many IP addresses share
+the source MAC (spoofing), and how many sources talk to the destination (distributed floods).
+
+\subsection{Learned Trust}
+An MLP maps the features $\mathbf{x}$ of a flow to the probability $p$ that it is an attack.
+The trust of the flow is $t_f = 1 - p$. On InSDN each flow has 33 features: TCP flag counts,
+packet and byte rates, timing, window sizes, direction ratios, protocol, service and origin.
+Addresses, ports and labels are never inputs.
+
+The GNN is a GraphSAGE edge classifier \cite{graphsage} built with PyTorch Geometric \cite{pyg}.
+Devices are nodes. Live, each network card is also a node linked to every IP it used, so a
+spoofing card shows up as one node joined to hundreds of addresses. Edges are flows and carry
+only their own features. A learned encoder turns each flow into a vector, and every node starts
+from the mean of its encoded flows and its degrees. Two GraphSAGE layers then pass messages,
+\begin{equation}
+\mathbf{h}_v^{(\ell+1)} = \mathrm{ReLU}\Big( W_1 \mathbf{h}_v^{(\ell)} + W_2 \frac{1}{|\mathcal{N}(v)|}
+\sum_{u\in\mathcal{N}(v)} \mathbf{h}_u^{(\ell)} \Big),
+\end{equation}
+and a scoring head reads the source node, the destination node and the flow to output $p$. All
+parts are trained together with Adam \cite{adam}. We also report an MLP that receives neighbourhood
+averages computed once in advance, in the style of SGC \cite{sgc}. It uses the graph but does not
+learn how to pass messages, so we call it ``MLP + graph features'' and not a GNN.
+
+Device trust combines the flow trusts $t_i$ of a device. Recent flows count more, and the result
+is pulled towards a neutral value when there is little evidence:
+\begin{equation}
+T_d = \frac{w_0 \cdot 0.5 + \sum_i w_i t_i}{w_0 + \sum_i w_i}, \qquad w_i = 0.5^{\,a_i/h},
+\end{equation}
+where $a_i$ is the age of flow $i$, the half life $h$ is 6\,h on InSDN and 60\,s live, and
+$w_0 = 3$. A device with no history has $T_d = 0.5$, so it is neither trusted nor condemned. A
+device is \emph{cold} when its recent evidence $\sum_i w_i$ is below 3. Decisions use
+\begin{equation}
+T = 0.25\, t_f + 0.75\, T_d,
+\end{equation}
+so one unusual connection from a long trusted PC does not block it, while a device whose flows
+keep scoring badly loses trust within seconds.
+
+\subsection{Semantics and the Intent Language}
+Each flow gets a service tag from its destination port, a sensitivity (HIGH for databases, remote
+access and file shares, LOW for the web, MEDIUM otherwise) and a behaviour tag from the graph
+context: spoofing, flood, port scan, brute force, external database access, Telnet, or normal.
+
+Operators write policy as intent. Groups are defined by host name, address, address range or
+CIDR block, and groups can contain other groups. A member named by host name is bound to its MAC
+address, so it keeps its groups when DHCP moves it, and whoever later gets its old address does not
+inherit them. Our test company used:\\[2pt]
+\noindent\begin{minipage}{\columnwidth}\footnotesize
+\begin{verbatim}
+group guests  = 203.0.113.0/24
+group finance = pc7, pc8, pc9, pc10, pc11
+isolate guests from databases
+isolate finance from engineering
+only admins may reach shell:ssh
+only fileshare_users may reach fileshare
+inspect partners -> *
+databases requires trust >= 0.8
+\end{verbatim}
+\end{minipage}\par\vspace{5pt}\noindent
+The compiler turns each group into a node, each member into a membership edge and each intent into
+a policy edge between groups. For a flow, the controller follows the source device to its groups,
+along the policy edges, to the groups of the destination. Every decision therefore names the
+intent line behind it. Mistyped intents are rejected with their line number.
+
+\subsection{Policy and Enforcement}
+Policies are checked in a fixed order and the first match wins (Table~\ref{tab:policy}).
+Dangerous behaviour is checked first, so trust can never excuse an observed attack. A cold device
+whose trust is uncertain, between 0.2 and 0.7, is mirrored to inspection instead of being dropped
+(Policy 9). A flow the model is confident about, with trust under 0.2, is still blocked, so spoofed
+packets that each look like a new device cannot slip through.
+
+\begin{table}[t]
+\caption{Policy Order (First Match Wins)}
+\label{tab:policy}
+\centering
+\footnotesize
+\begin{tabular}{cL{4.9cm}l}
+\toprule
+No. & Condition & Path\\
+\midrule
+7 & Dangerous behaviour & Blocked\\
+8 & Telnet & Inspected\\
+10 & Intent: deny, isolate or ``only'' broken & Blocked\\
+9 & Cold device, trust 0.2 to 0.7, would be blocked & Inspected\\
+1 & Trust at least 0.7 & Direct\\
+2 & Trust at least 0.4, LOW sensitivity & Direct\\
+3 & Trust at least 0.4, MEDIUM sensitivity & Inspected\\
+4 & Trust at least 0.4, HIGH sensitivity & Blocked\\
+5 & Trust under 0.4, LOW sensitivity & Inspected\\
+6 & Trust under 0.4, MEDIUM or HIGH & Blocked\\
+11 & Intent: trust below required level & Blocked\\
+12 & Intent: inspect, path would be direct & Inspected\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Decisions become OpenFlow 1.3 rules. A direct flow is forwarded normally. An inspected flow is
+copied to the inspection host and also forwarded. A blocked flow keeps its rule but with no
+actions, so packets are dropped while its counters keep running. A device whose trust falls below
+0.25 is quarantined for 300\,s by one rule that matches its IP \emph{and} its MAC, so a different
+machine later given the same IP is not affected. A card that sends from many IP addresses is
+dropped by MAC alone. Every change is logged with the device, destination, tags, both trust values,
+the policy number and the reason. If the controller goes down, the switches pass nothing.
+
+When we first ran the GNN live, it occasionally scored almost every flow in the network as an
+attack for a few seconds. We added a guard for this. If at least three, and at least half, of the
+long trusted devices in a poll are suddenly called attackers, that poll is treated as a model
+failure and those devices are judged on their history. The guard lasts at most six polls (12\,s),
+so a real attack on many machines at once cannot hide behind it.
+
+\section{Experimental Setup}
+\subsection{Dataset and Evaluation}
+InSDN \cite{insdn} contains 343,889 flows: 68,424 normal flows, 138,722 attacks on the Open vSwitch
+controller plane and 136,743 attacks on a Metasploitable 2 host, covering DoS, DDoS, probes, brute
+force, web attacks, botnets and U2R. We used a 5,000 flow sample (seed 42), of which 79.7\% are
+attacks. InSDN has very few hosts. One host, 192.168.20.133, produces about 80\% of all normal
+traffic.
+
+Every score we report is out of fold: it comes from a model that never saw that flow in training,
+and the label is only ever the training target. We used three splits. The first is a random split
+into five folds. The second trains on the earliest 70\% of flows and tests on the latest 30\%,
+which is how a deployed system is used. The third holds out whole source hosts, to test devices
+the model has never met.
+
+\subsection{Live Network}
+We built a company network of 39 hosts and 8 Open vSwitch switches \cite{ovs} in Mininet
+\cite{mininet}, running under WSL2 Ubuntu 22.04 and controlled by os-ken, a maintained fork of
+the Ryu SDN framework \cite{osken}. A core switch connects an office distribution switch with
+three floors, a server room (database, SSH, DNS, file share), a DMZ (two web servers and mail),
+and an internet border with eight customers, a partner and an outside attacker. An inspection host
+hangs off the core. Desktop links run at 100\,Mb/s with 0.5\,ms delay, the backbone at 1\,Gb/s,
+the WAN link at 100\,Mb/s with 5\,ms delay, and internet hosts are 10 to 40\,ms away.
+
+Thirty legitimate hosts generate a random mix of web, DNS, file share, mail, printing and database
+traffic, and the two administrators also use SSH. Each request is logged as a success or a
+failure. The scenario contains an insider port scan of the database, SSH brute force from outside,
+a SYN flood with spoofed source addresses, external database access, and finally the insider's IP
+being handed to a new and innocent PC. To train the live models, we recorded 29,513 labelled flow
+observations with enforcement switched off. A flow counts as an attack if it comes from an
+attacker's network card.
+
+We ran the same scenario against seven controller configurations, three times each, in
+interleaved rounds: no security; rules only (the hand tuned score plus behaviour rules); MLP with
+flow features only; MLP with graph features; the full system (MLP with graph features plus
+behaviour rules); GNN only; and GNN plus behaviour rules.
+
+\section{Results}
+\subsection{Correcting Our Earlier Prototype}
+Our first prototype started each flow at a trust of 0.9 if its label was normal and 0.3 otherwise,
+then subtracted penalties. The score already contained the answer, which is a form of label
+leakage \cite{leakage}. Table~\ref{tab:leak} shows what happens when the label is taken out. The
+rules then catch only 52.6\% of attacks.
+
+\begin{table}[t]
+\caption{Rule Based Trust With and Without the Label (InSDN)}
+\label{tab:leak}
+\centering
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Trust score & Acc. & Prec. & Recall & F1\\
+\midrule
+Rules with label base & 0.980 & 0.975 & 1.000 & 0.987\\
+Same rules, no label & 0.603 & 0.954 & 0.526 & 0.679\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Learned Trust on InSDN}
+Table~\ref{tab:insdn} and Fig.~\ref{fig:insdn} compare the three models. On a random split all of
+them score close to 1.0, because InSDN has so few hosts that a model can partly memorise them. The
+realistic test is to train on the past and test on the future. There the graph helps (F1 0.821 to
+0.950), and learned message passing helps further (0.995).
+
+\begin{table}[t]
+\caption{Trust Models on InSDN (5,000 Flows, Out of Fold)}
+\label{tab:insdn}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccc}
+\toprule
+Model & Acc. & Prec. & Recall & F1 & AUC\\
+\midrule
+\multicolumn{6}{l}{\textit{Random split, five folds}}\\
+MLP, flow only & 0.996 & 0.997 & 0.998 & 0.997 & 0.999\\
+MLP + graph features & 0.999 & 0.999 & 1.000 & 1.000 & 1.000\\
+GNN (GraphSAGE) & 1.000 & 1.000 & 0.999 & 1.000 & 1.000\\
+\multicolumn{6}{l}{\textit{Trained on past, tested on future}}\\
+MLP, flow only & 0.844 & 0.697 & 1.000 & 0.821 & 0.998\\
+MLP + graph features & 0.962 & 0.904 & 1.000 & 0.950 & 0.950\\
+\textbf{GNN (GraphSAGE)} & \textbf{0.997} & \textbf{0.991} & \textbf{1.000} & \textbf{0.995} & \textbf{0.997}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/insdn_f1.pdf}
+\caption{F1 score of the three trust models on InSDN. A random split flatters every model. Trained
+on past traffic and tested on future traffic, the GNN keeps an F1 score of 0.995.}
+\label{fig:insdn}
+\end{figure}
+
+\subsection{Devices Never Seen in Training}
+Holding out whole hosts gives mixed results (Table~\ref{tab:unseen}). The GNN catches every attack
+from 192.168.3.130, where the MLP caught 38.5\%, and raises no false alarms on 185.127.17.56, where
+the MLP raised 37.2\%. It does worse on 200.175.2.130, catching 54.4\% against 74.5\%. Neither model
+recognises the normal traffic of 192.168.20.133 once it is held out. That host makes up about 80\%
+of the normal class, so nothing similar is left to learn from. This is the cold start problem,
+and it is a limit of the dataset that identity and probation can contain but not solve.
+
+\begin{table}[t]
+\caption{Hosts Held Out of Training}
+\label{tab:unseen}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcc}
+\toprule
+Host & Role & MLP + graph & GNN\\
+\midrule
+200.175.2.130 & attacker & 74.5\% caught & 54.4\% caught\\
+192.168.3.130 & attacker & 38.5\% caught & 100\% caught\\
+185.127.17.56 & mixed & 37.2\% false alarms & 0\% false alarms\\
+192.168.20.133 & normal & 100\% false alarms & 100\% false alarms\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{A Reused DHCP Address}
+We replayed 150 real normal flows under the IP of the internal attacker 192.168.3.130, two days
+after its last flow, as if DHCP had given that address to someone new. With the graph keyed by IP,
+the new user inherited the attacker's history and got a device trust of 0.222, which is high risk.
+With devices keyed by identity, the new user scored 0.98, and the attacker's own flows were still
+all caught. Live, the same thing held in every run. The new PC received the insider's address
+192.168.20.30 while the insider's quarantine rule was still installed, and it reached the web
+server 5 of 5 times and the database 3 of 3 times.
+
+\subsection{Live Ablation}
+On the recorded live traffic, graph context cut false alarms from 6.3\% (flow features only) to
+1.8\% (MLP with graph features), with F1 0.988 and 0.997. The GNN reached F1 0.997 with 2.6\% false
+alarms. Fig.~\ref{fig:ablation} shows what happened when each configuration ran live.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/live_ablation.pdf}
+\caption{Live ablation, mean of three runs per configuration; error bars show the lowest and
+highest run. (a) SSH brute force attempts that got through. (b) Legitimate flows that were wrongly
+blocked.}
+\label{fig:ablation}
+\end{figure*}
+
+Learning made the difference. With rules only, brute force got through in two of three runs, up to
+4 of 5 attempts, and 20 to 24 legitimate file share and database flows were blocked in every run.
+Every configuration with learned trust stopped all attacks, and the MLP based ones blocked no
+legitimate flow. The wrong blocks under rules only all came from Policy 4. The hand tuned score
+lands between 0.4 and 0.7 for normal file share and database traffic, which sensitive services
+reject. The behaviour rules turned out not to be needed for these attacks, although when they are
+present they fire first and make almost all the blocks (99.7\% in the full system). Two scenario
+measures did not separate the configurations: the spoofed flood was too weak to hurt customers
+even with no security, and our scan did not include the database port.
+
+\subsection{The GNN in Live Operation}
+Across 18 live runs, the GNN stopped every attack. In three of its first twelve runs it also blocked
+11 to 38 legitimate flows to the database, SSH and file servers. We first suspected guilt by
+association with attacked servers, but three designs (the original, a head that ignores the
+destination node, and message passing only along network card links) all gave the same false alarm
+rate of about 5\% on such flows offline. The blocks also happened in quiet periods. A debug log
+showed the real cause: for about 8\,s the GNN scored almost every flow as an attack, including DNS
+and web traffic from PCs it had trusted for minutes, and then recovered. The graph at that moment
+looked ordinary, with 67 nodes and 160 to 240 flows, and we have not found the trigger. With the
+guard in place, the last six runs blocked 2, 0, 0 and 0, 0, 0 legitimate flows. The panic did not
+come back in those runs, so the guard is proven by unit tests, not by a live catch.
+
+\subsection{Intent Checks and the Dashboard}
+We checked every intent with ordinary connection attempts while the office traffic ran
+(Table~\ref{tab:intent}), and all nine checks passed with 99.3\% of legitimate requests succeeding.
+The stricter database rule had a visible cost: 5 of 36 database requests failed from devices whose
+trust had not yet reached 0.8. The finance isolation failed at first, because traffic between
+floors never reaches the core switch. Compiling deny intents into rules on every switch fixed it.
+Fig.~\ref{fig:dash} shows the controller's live dashboard during an attack.
+
+\begin{table}[t]
+\caption{Live Checks of the Operator Intents}
+\label{tab:intent}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{2.9cm}L{2.9cm}l}
+\toprule
+Intent & Check & Result\\
+\midrule
+isolate guests from databases & customer to database & 0/3\\
+isolate finance from engineering & finance PC to engineering PC; to floor 3 & 0/3; 3/3\\
+only admins may reach SSH & office PC; admin & 0/3; 3/3\\
+only file share users reach file share & customer; staff PC & 0/3; 3/3\\
+databases require trust 0.8 & trusted PC to database & 3/3\\
+inspect partners & 3 partner web requests & 32 packets\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/dashboard_graph.png}
+\caption{The controller's live dashboard at the end of a run. Top: the knowledge graph, with
+nodes coloured by device trust and edges coloured by how each flow is routed (orange edges from the
+partner are inspected). Bottom: devices identified by IP and MAC address. The new PC holds the
+insider's old address 192.168.20.30 and has a trust of 0.93.}
+\label{fig:dash}
+\end{figure}
+
+\section{Discussion}
+\subsection{Interpretation}
+Two results stand out. The first is that hand written trust rules are both leaky and weak: once
+the label is removed they miss half of the attacks, and live they block normal users. A learned
+score separates the classes cleanly, so the sensitivity matrix of the policy engine works as
+intended. The second is that the graph matters most when traffic changes over time. On a random
+split every model looks perfect, but trained on the past and tested on the future, the GNN keeps an
+F1 score of 0.995 where the flow only MLP drops to 0.821. Learning the neighbourhood, rather than
+handing the model fixed summaries of it, is what gives the extra margin.
+
+Running the system live taught us things that offline numbers could not. Scoring a blocked flow
+again made innocent devices look guilty, because their counters then described our own drop. A
+single SSH connection cannot be told apart from one brute force attempt without the device's
+history. Devices whose history had faded during a long pause had to count as new again. None of
+these showed up on InSDN.
+
+\subsection{Limitations}
+\begin{enumerate}
+\item The live models were trained and tested on the same network with the same tools, so their
+live scores are optimistic. The InSDN split by time is the stronger evidence.
+\item Devices unlike anything in training are misjudged, as the held out host 192.168.20.133 shows.
+\item The trigger of the GNN panic is unknown. The guard limits the damage but does not remove the
+cause.
+\item Inspection mirrors traffic and still forwards it. Nothing inline can stop a flow it dislikes.
+\item Identity relies on the MAC address the switch sees. This works on our flat network but would
+need access switch data or DHCP logs on a routed one, and MAC addresses can be spoofed.
+\item The samples are small: 5,000 InSDN flows, three live runs per configuration, and one training
+seed.
+\end{enumerate}
+
+\section{Conclusion}
+We built a Zero Trust SDN controller in which one network knowledge graph carries identity, learned
+trust, operator intent and enforcement. Our main findings are as follows.
+\begin{enumerate}
+\item Our earlier rule based trust score depended on the label. Without it, the rules caught only
+52.6\% of InSDN attacks.
+\item A GraphSAGE GNN reaches an F1 score of 0.995 on InSDN when trained on past traffic and tested
+on future traffic, against 0.821 without graph information.
+\item Live, every configuration with learned trust stopped all attacks, while the rules only design
+let brute force through and blocked 20 to 24 legitimate flows per run.
+\item Identifying devices by IP and MAC protected a new user who received an attacker's address.
+\item All nine operator intents were enforced as written.
+\end{enumerate}
+Future work will (i) test on a second, differently built network to measure real generalisation;
+(ii) find the trigger of the GNN panic and repeat the live runs with several seeds; (iii) replace
+the inspection mirror with an inline path that can stop traffic; (iv) take device identity from
+DHCP logs or 802.1X; and (v) test attackers who shape their traffic to look normal.
+
+The code, data processing scripts and live demo are available at: \textbf{[GitHub link]}.
+
+\section*{Acknowledgment}
+We thank Dr. Sundaresan S and the Department of Artificial Intelligence \& Data Science, Amrita
+Vishwa Vidyapeetham, Coimbatore, for their guidance and for the computing facilities used in this
+work.
+
+\begin{thebibliography}{00}
+\bibitem{nist} S. Rose, O. Borchert, S. Mitchell, and S. Connelly, ``Zero trust architecture,''
+NIST, Gaithersburg, MD, USA, Special Publication 800-207, 2020.
+\bibitem{openflow} N. McKeown \textit{et al.}, ``OpenFlow: Enabling innovation in campus networks,''
+\textit{ACM SIGCOMM Comput. Commun. Rev.}, vol. 38, no. 2, pp. 69--74, 2008.
+\bibitem{sdnsurvey} D. Kreutz, F. M. V. Ramos, P. E. Ver\'issimo, C. E. Rothenberg, S. Azodolmolky,
+and S. Uhlig, ``Software-defined networking: A comprehensive survey,'' \textit{Proc. IEEE}, vol. 103,
+no. 1, pp. 14--76, 2015.
+\bibitem{ztsdn} C. Katsis and E. Bertino, ``ZT-SDN: An ML-powered zero-trust architecture for
+software-defined networks,'' \textit{ACM Trans. Privacy Secur.}, vol. 28, no. 2, Art. no. 23,
+pp. 1--35, Feb. 2025, doi: 10.1145/3712262.
+\bibitem{zts} Y. He, D. Huang, L. Chen, Y. Ni, and X. Ma, ``A survey on zero trust architecture:
+Challenges and future trends,'' \textit{Wireless Commun. Mobile Comput.}, vol. 2022, Art. no. 6476274,
+pp. 1--13, Jun. 2022, doi: 10.1155/2022/6476274.
+\bibitem{ibn} A. Leivadeas and M. Falkner, ``A survey on intent-based networking,'' \textit{IEEE
+Commun. Surveys Tuts.}, vol. 25, no. 1, pp. 625--655, 1st Quart. 2023,
+doi: 10.1109/COMST.2022.3215919.
+\bibitem{kgsem} F. Zhou, Y. Li, M. Xu, L. Yuan, Q. Wu, R. Q. Hu, and N. Al-Dhahir, ``Cognitive
+semantic communication systems driven by knowledge graph: Principle, implementation, and
+performance evaluation,'' \textit{IEEE Trans. Commun.}, vol. 72, no. 1, pp. 193--208, Jan. 2024.
+\bibitem{kid} X. Chang, C. Yang, H. Wang, Y. Ouyang, R. Dong, J. Guo, Z. Ji, and X. Liu, ``KID:
+Knowledge graph-enabled intent-driven network with digital twin,'' in \textit{Proc. 27th Asia-Pacific
+Conf. Commun. (APCC)}, Jeju, South Korea, 2022, pp. 272--277.
+\bibitem{kg6g} R. Sun, N. Cheng, C. Li, F. Chen, and W. Chen, ``A comprehensive survey of
+knowledge-driven deep learning for intelligent wireless network optimization in 6G,'' \textit{IEEE
+Commun. Surveys Tuts.}, vol. 28, pp. 1099ff., 2026.
+\bibitem{dhcp} R. Droms, ``Dynamic host configuration protocol,'' IETF RFC 2131, 1997.
+\bibitem{graphsage} W. L. Hamilton, R. Ying, and J. Leskovec, ``Inductive representation learning on
+large graphs,'' in \textit{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, 2017, pp. 1024--1034.
+\bibitem{pyg} M. Fey and J. E. Lenssen, ``Fast graph representation learning with PyTorch
+Geometric,'' in \textit{Proc. ICLR Workshop Represent. Learn. Graphs Manifolds}, 2019.
+\bibitem{adam} D. P. Kingma and J. Ba, ``Adam: A method for stochastic optimization,'' in
+\textit{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2015.
+\bibitem{sgc} F. Wu, A. Souza, T. Zhang, C. Fifty, T. Yu, and K. Weinberger, ``Simplifying graph
+convolutional networks,'' in \textit{Proc. 36th Int. Conf. Mach. Learn. (ICML)}, 2019,
+pp. 6861--6871.
+\bibitem{insdn} M. S. Elsayed, N.-A. Le-Khac, and A. D. Jurcut, ``InSDN: A novel SDN intrusion
+dataset,'' \textit{IEEE Access}, vol. 8, pp. 165263--165284, 2020.
+\bibitem{ovs} B. Pfaff \textit{et al.}, ``The design and implementation of Open vSwitch,'' in
+\textit{Proc. 12th USENIX Symp. Netw. Syst. Design Implement. (NSDI)}, 2015, pp. 117--130.
+\bibitem{mininet} B. Lantz, B. Heller, and N. McKeown, ``A network in a laptop: Rapid prototyping
+for software-defined networks,'' in \textit{Proc. 9th ACM Workshop Hot Topics Netw. (HotNets)},
+2010.
+\bibitem{osken} OpenStack, ``os-ken: A component-based software-defined networking framework,''
+[Online]. Available: \url{https://opendev.org/openstack/os-ken}
+\bibitem{leakage} S. Kaufman, S. Rosset, C. Perlich, and O. Stitelman, ``Leakage in data mining:
+Formulation, detection, and avoidance,'' \textit{ACM Trans. Knowl. Discov. Data}, vol. 6, no. 4,
+Art. no. 15, pp. 1--21, Dec. 2012, doi: 10.1145/2382577.2382579.
+\end{thebibliography}
+
+\end{document}

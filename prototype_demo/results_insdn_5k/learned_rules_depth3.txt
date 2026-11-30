@@ -1,0 +1,22 @@
+|--- Pkt Len Std <= 13.5
+|   |--- Init Bwd Win Byts <= 31016.0
+|   |   |--- Flow Duration <= 65336488.0
+|   |   |   |--- class: attack
+|   |   |--- Flow Duration >  65336488.0
+|   |   |   |--- class: normal
+|   |--- Init Bwd Win Byts >  31016.0
+|   |   |--- Flow Duration <= 46052.5
+|   |   |   |--- class: normal
+|   |   |--- Flow Duration >  46052.5
+|   |   |   |--- class: normal
+|--- Pkt Len Std >  13.5
+|   |--- SYN Flag Cnt <= 0.5
+|   |   |--- Idle Mean <= 62300000.0
+|   |   |   |--- class: normal
+|   |   |--- Idle Mean >  62300000.0
+|   |   |   |--- class: attack
+|   |--- SYN Flag Cnt >  0.5
+|   |   |--- Init Bwd Win Byts <= 46600.0
+|   |   |   |--- class: attack
+|   |   |--- Init Bwd Win Byts >  46600.0
+|   |   |   |--- class: normal

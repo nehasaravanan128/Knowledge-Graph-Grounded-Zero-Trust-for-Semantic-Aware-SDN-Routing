@@ -1,0 +1,24 @@
+# Operator intent for the demo company. Read by the controller at start-up (intents.py).
+# Groups: who is who, by host name, address, address range or CIDR.
+group finance     = pc7, pc8, pc9, pc10, pc11            # floor 2
+group engineering = pc1, pc2, pc3, pc4, pc5, pc6          # floor 1
+group admins      = admin1, admin2
+group staff       = finance, engineering, admins, pc12, pc13, pc14, pc15, pc16, newpc
+group guests      = 203.0.113.0/24                        # customers on the internet
+group partners    = partner
+group printers    = printer
+group databases   = db
+group shell       = sshsrv
+group fileshare   = files
+group fileshare_users = staff, printers               # printers report status to the file server
+
+service ssh  = 22
+service mysql = 3306
+
+# Intent
+isolate guests from databases          # the public never touches the database
+isolate finance from engineering       # "isolate finance traffic"
+only admins may reach shell:ssh        # SSH is for administrators only
+only fileshare_users may reach fileshare   # file shares are internal
+inspect partners -> *                  # everything a partner sends is inspected
+databases requires trust >= 0.8        # stricter bar than the default 0.7 for HIGH services
